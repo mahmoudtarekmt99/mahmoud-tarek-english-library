@@ -2195,40 +2195,7 @@ function renderCertificate(){
   '<p>قد أتم اختبار تحديد المستوى وحقق مستوى</p><div class="level en">'+esc(d.level)+'</div>'+
   '<p>الدرجة: <b>'+esc(d.score)+'</b>'+(d.age?' &nbsp;·&nbsp; السن: <b>'+esc(d.age)+'</b>':'')+' &nbsp;·&nbsp; النقاط: <b>'+d.points+'</b></p>'+
   '<p>التاريخ: '+esc(d.date)+'</p><p style="margin-top:44px"><b>Mr. Mahmoud Tarek</b><br>English Teacher<br><span class="en">0575112439 · 01001457554</span></p></div>'+
-  '<script>window.onload=function(){setTimeout(function(){window.print()},350)}<\/script>
-<script>
-(function(){
-var inFB=/FBAN|FBAV|Instagram/i.test(navigator.userAgent);
-function fallbackAudio(text,slow){
- try{var a=new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q='+encodeURIComponent(text.slice(0,180)));a.playbackRate=slow?0.75:1;var p=a.play();if(p)p.catch(function(){showChrome()});return true}catch(e){showChrome();return false}
-}
-function showChrome(){
- if(document.getElementById('chromeHint'))return;
- var d=document.createElement('div');d.id='chromeHint';d.style.cssText='position:fixed;left:12px;right:12px;bottom:86px;z-index:99999;background:#123;color:#fff;padding:14px;border-radius:16px;text-align:center;font-weight:700';
- d.innerHTML='الصوت محجوب جوه فيسبوك 🔊<br><a style="color:#ffd166" href="intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end">افتح في كروم</a> أو انسخ الرابط وافتحه في كروم';
- document.body.appendChild(d);setTimeout(function(){d.remove()},9000);
-}
-function robustSpeak(text,slow){
- text=String(text||'');if(!text)return;
- if(!('speechSynthesis' in window)){fallbackAudio(text,slow);return}
- try{
-  speechSynthesis.resume();
-  var voices=speechSynthesis.getVoices();
-  var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=slow?0.6:0.92;
-  var v=voices.find(function(x){return /^en/i.test(x.lang)});if(v)u.voice=v;
-  var started=false;u.onstart=function(){started=true};
-  u.onerror=function(){fallbackAudio(text,slow)};
-  speechSynthesis.cancel();speechSynthesis.speak(u);
-  setTimeout(function(){if(!started && !speechSynthesis.speaking){try{speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){} setTimeout(function(){if(!started&&!speechSynthesis.speaking)fallbackAudio(text,slow)},700)}},800);
- }catch(e){fallbackAudio(text,slow)}
-}
-window.speak=robustSpeak;window.say=robustSpeak;
-document.addEventListener('click',function(){try{if('speechSynthesis' in window){speechSynthesis.resume();speechSynthesis.getVoices()}}catch(e){}},{once:true});
-if('speechSynthesis' in window){speechSynthesis.onvoiceschanged=function(){speechSynthesis.getVoices()};speechSynthesis.getVoices()}
-if(inFB)setTimeout(showChrome,1200);
-})();
-</script>
-</body></html>');
+  '<script>window.onload=function(){setTimeout(function(){window.print()},350)}<\/script></body></html>');
   w.document.close();
   awardOnce("certificate-"+d.level+"-"+todayKey(),10,"عملت شهادة المستوى");
  });
@@ -2681,7 +2648,7 @@ function persist(){save("mt-creative-v1",store)}
 function basePoints(){var b=$("#pointsBadge"),n=b?parseInt((b.textContent||"").replace(/[^0-9]/g,""),10):0;return isNaN(n)?0:n}
 function points(){return basePoints()+(store.bonus||0)}
 function award(n,label){store.bonus=(store.bonus||0)+n;persist();renderCompanion();alert(label+" +"+n+" نقطة ⭐")}
-function speak(t,slow){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?.55:.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function speak(t,slow){if(window.__robustSpeak)return window.__robustSpeak(t,slow);try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?0.55:0.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
 function dayNum(){return Math.floor(Date.now()/86400000)}
 /* companion */
@@ -2768,7 +2735,7 @@ setInterval(function(){[renderCompanion,renderTreasure,renderStar].forEach(safeR
 "use strict";
 var $=function(q){return document.querySelector(q)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function speak(t,slow){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?.55:.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function speak(t,slow){if(window.__robustSpeak)return window.__robustSpeak(t,slow);try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?0.55:0.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var SCENES=[
@@ -2824,7 +2791,7 @@ render();
 "use strict";
 var $=function(q){return document.querySelector(q)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function speak(t,slow){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?.55:.92;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function speak(t,slow){if(window.__robustSpeak)return window.__robustSpeak(t,slow);try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?0.55:0.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 var TOPICS=[
 {title:"تعارف واجتماعيات",icon:"👋",phrases:[["Nice to meet you.","سعيد بمقابلتك"],["What do you do?","بتشتغل إيه؟"],["I work as an English teacher.","أنا بشتغل مدرس إنجليزية"],["Let's keep in touch.","خلينا على تواصل"],["See you soon!","أشوفك قريب"]],shadow:"Hi, I am Mahmoud. I am from Egypt, and I work as an English teacher. Nice to meet you!",prompt:"عرّف نفسك في 30 ثانية: اسمك، بلدك، شغلك أو دراستك، وهواية بتحبها."},
 {title:"جامعة وشغل",icon:"🎓",phrases:[["I have a meeting at ten.","عندي اجتماع الساعة عشرة"],["Could you send me the file?","ممكن تبعت لي الملف؟"],["I need more time, please.","محتاج وقت أكتر لو سمحت"],["Let's discuss this tomorrow.","خلينا نناقش ده بكرة"],["Good job, well done!","شغل ممتاز، أحسنت"]],shadow:"Excuse me, I have a question about the lesson. Could you explain it again, please?",prompt:"اتكلم عن يومك في الجامعة أو الشغل، وإيه أصعب حاجة وإيه أحلى حاجة."},
@@ -2868,7 +2835,7 @@ render();
 <script>
 (function(){
 function $(s){return document.querySelector(s)}
-function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+function say(t){if(window.__robustSpeak)return window.__robustSpeak(t);try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
 var aiStep=0,aiQs=["Hello hero! What is your name?","Nice to meet you! Where are you from?","Great! What do you like doing in your free time?","Awesome! What is your dream job?","You did great today, hero! See you tomorrow!"];
 $('#aiStart').onclick=function(){aiStep=0;$('#aiChat').textContent=aiQs[0];say(aiQs[0])};
 $('#aiTalk').onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('#aiYou').textContent='المتصفح مش داعم التعرف على الصوت، اكتب ردك في بالك وكمل بالزر.';aiStep=Math.min(aiStep+1,aiQs.length-1);$('#aiChat').textContent=aiQs[aiStep];say(aiQs[aiStep]);return}
@@ -2901,7 +2868,7 @@ if(localStorage.getItem('mt-daily-notify')==='1'&&'Notification' in window&&Noti
 <script>
 (function(){
 function $(s){return document.querySelector(s)}
-function say(t,rate){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function say(t,rate){if(window.__robustSpeak)return window.__robustSpeak(t,rate&&rate<0.8);try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function addPoints(n){try{var v=parseInt(localStorage.getItem('mt-points')||'0',10)||0;localStorage.setItem('mt-points',String(v+n))}catch(e){}}
 
 /* Escape room */
@@ -3047,6 +3014,38 @@ if(q)q.addEventListener("input",function(){
   });
 });
 if(location.hash&&location.hash.length>1)openTarget(location.hash.slice(1),false);
+})();
+</script>
+<script>
+(function(){
+var inFB=/FBAN|FBAV|Instagram/i.test(navigator.userAgent);
+function fallbackAudio(text,slow){
+ try{var a=new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q='+encodeURIComponent(text.slice(0,180)));a.playbackRate=slow?0.75:1;var p=a.play();if(p)p.catch(function(){showChrome()});return true}catch(e){showChrome();return false}
+}
+function showChrome(){
+ if(document.getElementById('chromeHint'))return;
+ var d=document.createElement('div');d.id='chromeHint';d.style.cssText='position:fixed;left:12px;right:12px;bottom:86px;z-index:99999;background:#123;color:#fff;padding:14px;border-radius:16px;text-align:center;font-weight:700';
+ d.innerHTML='الصوت محجوب جوه فيسبوك 🔊<br><a style="color:#ffd166" href="intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end">افتح في كروم</a> أو انسخ الرابط وافتحه في كروم';
+ document.body.appendChild(d);setTimeout(function(){d.remove()},9000);
+}
+function robustSpeak(text,slow){
+ text=String(text||'');if(!text)return;
+ if(!('speechSynthesis' in window)){fallbackAudio(text,slow);return}
+ try{
+  speechSynthesis.resume();
+  var voices=speechSynthesis.getVoices();
+  var u=new SpeechSynthesisUtterance(text);u.lang='en-US';var base=(typeof playbackSpeed==='number'?playbackSpeed:0.92);u.rate=slow?Math.max(0.3,base*0.7):base;
+  var v=voices.find(function(x){return /^en/i.test(x.lang)});if(v)u.voice=v;
+  var started=false;u.onstart=function(){started=true};
+  u.onerror=function(){fallbackAudio(text,slow)};
+  speechSynthesis.cancel();speechSynthesis.speak(u);
+  setTimeout(function(){if(!started && !speechSynthesis.speaking){try{speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){} setTimeout(function(){if(!started&&!speechSynthesis.speaking)fallbackAudio(text,slow)},700)}},800);
+ }catch(e){fallbackAudio(text,slow)}
+}
+window.__robustSpeak=robustSpeak;window.speak=robustSpeak;window.say=robustSpeak;
+document.addEventListener('click',function(){try{if('speechSynthesis' in window){speechSynthesis.resume();speechSynthesis.getVoices()}}catch(e){}},{once:true});
+if('speechSynthesis' in window){speechSynthesis.onvoiceschanged=function(){speechSynthesis.getVoices()};speechSynthesis.getVoices()}
+if(inFB)setTimeout(showChrome,1200);
 })();
 </script>
 </body>
