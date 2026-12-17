@@ -191,7 +191,7 @@ nav.links{display:none!important}
 @media(max-width:900px){.dash-grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:520px){.dash-grid{grid-template-columns:repeat(3,1fr);gap:8px}.dash-tile{min-height:96px;font-size:13px;padding:10px 4px 8px}.dash-tile .ic{width:46px;height:46px;font-size:24px}.hero img{max-height:170px}}
 body.app section:not(#dashboard){display:none}
-body.app section.open{display:block;animation:dashIn .25s ease}
+body.app section.open{display:block!important;animation:dashIn .25s ease}
 body.app.in-section #home,body.app.in-section #dashboard,body.app.in-section footer{display:none}
 @keyframes dashIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 #backHome{position:fixed;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-end:14px;z-index:98;display:none;background:var(--gold);color:#231800;border:0;border-radius:999px;padding:12px 20px;font-weight:900;box-shadow:0 14px 34px rgba(0,0,0,.35);min-height:48px}
@@ -2975,11 +2975,12 @@ vocab.forEach(function(v){
 "use strict";
 document.body.classList.add("app");
 var sections=[].slice.call(document.querySelectorAll("section:not(#dashboard)"));
+function setHash(h){try{history.pushState(null,"",h)}catch(e){try{location.hash=h}catch(_){}}}
 function showHome(push){
-  sections.forEach(function(x){x.classList.remove("open")});
+  sections.forEach(function(x){x.classList.remove("open");x.style.display=""});
   document.body.classList.remove("in-section");
-  if(push!==false)history.pushState(null,"","#home");
-  window.scrollTo({top:0,behavior:"smooth"});
+  if(push!==false)setHash("#home");
+  window.scrollTo(0,0);
 }
 function openTarget(id,push){
   if(!id||id==="home"||id==="dashboard"){showHome(push);return true}
@@ -2987,13 +2988,12 @@ function openTarget(id,push){
   var sec=el.tagName==="SECTION"?el:el.closest("section");
   if(!sec||sec.id==="dashboard"){showHome(push);return true}
   sec.classList.remove("hidden");
-  sections.forEach(function(x){x.classList.toggle("open",x===sec)});
+  var anc=el;while(anc&&anc!==document.body){if(anc.classList)anc.classList.remove("hidden");anc=anc.parentElement}
+  sections.forEach(function(x){var on=x===sec;x.classList.toggle("open",on);x.style.display=on?"block":""});
   document.body.classList.add("in-section");
-  if(push!==false)history.pushState(null,"","#"+id);
-  requestAnimationFrame(function(){
-    if(el===sec){window.scrollTo({top:0,behavior:"smooth"})}
-    else{el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash-target");setTimeout(function(){el.classList.remove("flash-target")},2200)}
-  });
+  if(push!==false)setHash("#"+id);
+  window.scrollTo(0,0);
+  if(el!==sec){setTimeout(function(){try{el.scrollIntoView({block:"start"})}catch(e){}el.classList.add("flash-target");setTimeout(function(){el.classList.remove("flash-target")},2200)},60)}
   return true;
 }
 document.addEventListener("click",function(e){
@@ -3003,6 +3003,7 @@ document.addEventListener("click",function(e){
 });
 document.getElementById("backHome").addEventListener("click",function(){showHome()});
 window.addEventListener("popstate",function(){openTarget(location.hash.slice(1),false)});
+window.addEventListener("hashchange",function(){openTarget(location.hash.slice(1),false)});
 var q=document.getElementById("dashSearch");
 if(q)q.addEventListener("input",function(){
   var v=q.value.trim();
