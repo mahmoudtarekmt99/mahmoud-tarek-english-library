@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d2b4c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="مكتبة محمود">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
 <title>مكتبة Mr. Mahmoud Tarek لتعلم الإنجليزية</title>
 <meta name="description" content="مكتبة متكاملة لتعلم الإنجليزية: اختبار تحديد مستوى، خطط A1 إلى C1، المهارات الأربع، قواعد، مفردات، نطق، فيديوهات، أطفال وامتحانات.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -167,7 +176,7 @@ nav.links a{padding:7px 8px;font-size:14px}
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="teacher-photo" role="img" aria-label="صورة مستر محمود طارق"></span><span>مكتبة محمود طارق<small class="en">Mr. Mahmoud Tarek English Library</small></span></a>
 <nav class="links" aria-label="أقسام المكتبة">
-<a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#challenge">تحدي 30 يوم</a><a href="#stories">القصص</a><a href="#games">الألعاب</a><a href="#certificate">الشهادة</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
+<a href="#path">🎯 مساري</a><a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#challenge">تحدي 30 يوم</a><a href="#stories">القصص</a><a href="#games">الألعاب</a><a href="#adventure-games">مغامرات 🎮</a><a href="#certificate">الشهادة</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
 </nav>
 <span class="points" id="pointsBadge">النقاط: 0</span>
 </div></header>
@@ -179,7 +188,7 @@ nav.links a{padding:7px 8px;font-size:14px}
 <h1>اتعلم إنجليزي خطوة بخطوة مع <span class="gold en">Mr. Mahmoud Tarek</span></h1>
 <p>ابدأ باختبار تحديد المستوى، وامشِ على خطة أسبوعية واضحة لمستواك من <b class="en">A1</b> لحد <b class="en">C1</b>، ودرّب المهارات الأربع: الاستماع والمحادثة والقراءة والكتابة — مع قواعد ومفردات ونطق وفيديوهات وتحدي كل يوم.</p>
 <div class="cta">
-<a class="btn btn-gold" href="#test">ابدأ اختبار المستوى</a>
+<a class="btn btn-gold" href="#path">🎯 امشِ على مسار مستواك</a><a class="btn btn-navy" href="#test">ابدأ اختبار المستوى</a>
 <a class="btn btn-navy" href="#plans">شوف خطط المستويات</a>
 <a class="btn btn-ghost" href="https://mahmoudtarekmt99.github.io/1000-words-and-sentences/" target="_blank" rel="noopener">موقع 1000 كلمة وجملة</a>
 </div>
@@ -225,6 +234,69 @@ nav.links a{padding:7px 8px;font-size:14px}
 </div>
 </div>
 </section>
+
+<!-- MT-PATH-GAMES-PWA-START -->
+<style>
+.path-levels{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}
+.path-level{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:14px 8px;font-weight:900;min-height:104px;box-shadow:var(--shadow)}
+.path-level .pl{font-size:28px;display:block;line-height:1.2}.path-level small{display:block;color:var(--muted);font-weight:800}
+.path-level.current{border-color:var(--gold);background:var(--gold-soft)}.path-level.passed{border-color:var(--green)}
+.path-level.locked{opacity:.55;cursor:not-allowed;filter:grayscale(.35)}
+.path-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.path-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.path-step{border:2px solid var(--line);background:var(--surface2);border-radius:16px;padding:14px}
+.path-step.done{border-color:var(--green);background:var(--green-soft)}
+.path-step .num{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:8px}
+.path-step.done .num{background:var(--green)}
+.path-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.path-actions .btn{flex:1 1 auto}
+.focus-toggle{display:flex;gap:10px;align-items:center;background:var(--teal-soft);border-radius:14px;padding:12px 14px;font-weight:900;margin:14px 0}
+.focus-toggle input{width:24px;height:24px;accent-color:var(--teal)}
+.gate-box,.game-box{margin-top:18px;border:2px dashed var(--gold);background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.gate-q,.game-q{font-size:21px;text-align:left;margin:14px 0}
+.lock-note{background:#fde8e8;color:#8c1d1d;border-radius:12px;padding:10px 14px;font-weight:900;margin:12px 0}
+@media(prefers-color-scheme:dark){.lock-note{background:#3d1e2e;color:#ffb3c8}}
+.game-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.game-stage{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;overflow:hidden}
+.chase-track{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;direction:ltr}
+.chase-cell{min-height:52px;border-radius:10px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-size:27px}
+.chase-cell.goal{background:var(--gold-soft);border-color:var(--gold)}
+.block-path{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;direction:ltr}
+.block-cell{aspect-ratio:1;border-radius:7px;background:#8a5a33;border:3px solid #5d3a1f;box-shadow:inset 0 0 0 3px rgba(255,255,255,.18);display:grid;place-items:center;font-size:22px;color:#fff}
+.block-cell.grass{background:#3f9d4e;border-color:#276b34}.block-cell.done{background:#27ae60;border-color:#14532d}
+.block-cell.hero{outline:4px solid var(--gold);transform:translateY(-4px)}
+.battle-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.battle-stats div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px}
+.battle-stats b{font-size:28px;display:block}.zone{height:16px;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#06b6d4);margin:14px 0;transition:width .4s}
+.game-feedback{border-radius:12px;padding:10px 14px;font-weight:900;margin-top:12px;display:none}
+.game-feedback.show{display:block}.game-feedback.good{background:var(--green-soft);color:var(--green)}.game-feedback.bad{background:#fde8e8;color:#8c1d1d}
+.install-panel{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+@media(max-width:800px){.path-levels{grid-template-columns:repeat(5,minmax(104px,1fr));overflow-x:auto;padding-bottom:6px}.chase-cell{min-height:42px;font-size:21px}.battle-stats{grid-template-columns:1fr 1fr 1fr}.gate-box,.game-box{padding:16px}}
+</style>
+<section id="path">
+<span class="kicker">مسارك خطوة بخطوة</span>
+<h2>مستواك ومسارك <span class="en">My Level Path</span></h2>
+<p class="lead">امشِ على مستوى واحد بس عشان ما تتشتتش. المستوى اللي بعده <b>مقفول 🔒</b> ومش هيفتح إلا لما تعدّي اختبار المستوى الحالي بنسبة <b>75% على الأقل</b> (6 من 8). أو اعمل اختبار تحديد المستوى وهيفتح لك لحد مستواك.</p>
+<div class="card">
+<div class="path-head"><h3 style="margin:0">🎯 اختار مستواك الحالي</h3><span class="tag gold" id="pathOverall"></span></div>
+<div class="path-levels" id="pathLevels" role="tablist" aria-label="مستويات المسار"></div>
+<label class="focus-toggle"><input type="checkbox" id="focusToggle"> <span>وضع التركيز: ورّيني محتوى مستواي بس وأخفي المشتتات</span></label>
+<div id="pathPanel"></div>
+<div class="path-actions">
+<button type="button" class="btn btn-gold" id="installAppBtn">📲 ثبّت المكتبة كتطبيق</button>
+<a class="btn btn-ghost" href="#test">اعمل اختبار تحديد المستوى</a>
+<a class="btn btn-teal" href="#adventure-games">العب بأسلوب المغامرة 🎮</a>
+</div>
+<div class="install-panel hidden" id="installPanel">
+<h3>تثبيت المكتبة على موبايلك</h3>
+<p><b>أندرويد (Chrome):</b> اضغط زر «ثبّت المكتبة كتطبيق» فوق، أو ⋮ ثم «تثبيت التطبيق / Install app».</p>
+<p><b>آيفون (Safari):</b> اضغط زر المشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية / Add to Home Screen».</p>
+<p><b>كمبيوتر:</b> اضغط أيقونة التثبيت في شريط العنوان أو زر التثبيت فوق.</p>
+<p style="margin:0">بعد التثبيت هتفتح المكتبة من أيقونتها زي أي تطبيق، وتقدم مسارك محفوظ على جهازك.</p>
+</div>
+<div class="gate-box" id="gateBox"></div>
+</div>
+</section>
+<!-- MT-PATH-END -->
 
 <!-- DAILY -->
 <section id="daily">
@@ -379,6 +451,20 @@ nav.links a{padding:7px 8px;font-size:14px}
 </div>
 <div class="card" id="gameCard"></div>
 </section>
+
+<!-- MT-ADVENTURE-GAMES-START -->
+<section id="adventure-games">
+<span class="kicker">ألعاب مغامرة بالأسئلة</span>
+<h2>العب واتعلم <span class="en">Adventure Quiz Games</span></h2>
+<p class="lead">ثلاث ألعاب أصلية من المكتبة، وأسئلة مستواك الحالي هي اللي بتحرك اللعب: إجابة صح تقدّمك، وإجابة غلط تقرّب الخطر. اختار لعبة وابدأ.</p>
+<div class="game-tabs" role="tablist" aria-label="ألعاب المغامرة">
+<button type="button" class="chip on" data-game-tab="chase">🐭 مطاردة الجبنة</button>
+<button type="button" class="chip" data-game-tab="block">🧱 مغامرة المكعبات</button>
+<button type="button" class="chip" data-game-tab="battle">🎯 معركة الكلمات</button>
+</div>
+<div class="game-box" id="gameBox"></div>
+</section>
+<!-- MT-ADVENTURE-GAMES-END -->
 
 <section id="certificate">
 <span class="kicker">شهادة المستوى</span>
@@ -1982,6 +2068,419 @@ if(typeof RES!=="undefined"){
 })();
 </script>
 <!-- MT-IDEAS-END -->
+
+<script>
+/* ---------- level path (locked) + adventure quiz games + PWA install ---------- */
+(function(){
+"use strict";
+var LEVELS=["A1","A2","B1","B2","C1"];
+var NAMES={A1:"المبتدئ",A2:"الأساسي",B1:"المتوسط",B2:"فوق المتوسط",C1:"المتقدم"};
+var PASS_PCT=75;
+var GATE={
+A1:[["I ___ a student.",["am","is","are","be"],0,"مع I بنستخدم am."],
+["She ___ from Egypt.",["am","is","are","be"],1,"مع she بنستخدم is."],
+["What is the opposite of 'big'?",["small","tall","fast","happy"],0,"عكس big هو small."],
+["He ___ football every Friday.",["play","plays","playing","played yesterday"],1,"مع he بنزود s."],
+["___ is your name?",["Where","When","What","Who"],2,"سؤال الاسم بـ What."],
+["I have two ___.",["book","books","a book","bookes"],1,"بعد two الاسم جمع."],
+["Choose the correct sentence:",["She don't like tea.","She doesn't likes tea.","She doesn't like tea.","She not like tea."],2,"doesn't + فعل من غير s."],
+["It is 7 o'clock. We ___ breakfast now.",["has","have","having yesterday","haves"],1,"مع we بنستخدم have."]],
+A2:[["Yesterday we ___ to the park.",["go","goes","went","gone"],2,"Yesterday = ماضي: went."],
+["This book is ___ than that one.",["interesting","more interesting","most interesting","interestinger"],1,"صفة طويلة: more + than."],
+["I am ___ to travel tomorrow.",["go","goes","going","went"],2,"going to + فعل للمستقبل."],
+["How ___ money do you need?",["many","much","few","long"],1,"Money لا تُعد: much."],
+["She was cooking when I ___.",["arrive","arrived","arrives","arriving"],1,"حدث قصير قطع الماضي المستمر."],
+["You ___ wear a seat belt in a car.",["must","mustn't to","don't must","musts"],0,"Must للوجوب."],
+["The shop is ___ the bank and the school.",["between","among","through","under"],0,"Between لاتنين."],
+["'Brave' means ___.",["scared","not afraid","tired","quiet"],1,"Brave يعني شجاع."]],
+B1:[["I have lived here ___ 2019.",["for","since","from","at"],1,"Since + سنة محددة."],
+["If it rains, we ___ at home.",["stay","would stay","will stay","stayed"],2,"شرط أول: If + present, will."],
+["I have never ___ sushi.",["eat","ate","eaten","eats"],2,"have + التصريف الثالث."],
+["I'm looking forward ___ you.",["see","to see","to seeing","seen"],2,"look forward to + فعل-ing."],
+["The window ___ by the wind last night.",["broke","was broken","breaks","breaking"],1,"مبني للمجهول في الماضي."],
+["He was tired. ___, he finished his work.",["Because","However","So that","Unless"],1,"However للتناقض."],
+["You ___ smoke here. It's forbidden.",["don't have to","mustn't","needn't","wouldn't"],1,"Mustn't للمنع."],
+["'Huge' means ___.",["tiny","very big","quiet","slow"],1,"Huge يعني ضخم."]],
+B2:[["By the time we arrived, the film ___.",["starts","had already started","has start","start"],1,"حدث أقدم: Past Perfect."],
+["___ the bad weather, we enjoyed the trip.",["Although","Despite","However","Because"],1,"Despite + اسم."],
+["He denied ___ the money.",["take","to take","taking","taken"],2,"deny + فعل-ing."],
+["He said, 'I am busy.' → He said he ___ busy.",["is","was","be","am"],1,"الكلام المنقول يرجع خطوة."],
+["I'd rather you ___ smoke here.",["don't","didn't","won't","not"],1,"I'd rather you + ماضي."],
+["The report ___ by Friday, I promise.",["will finish","will be finished","finishes yesterday","finish"],1,"مبني للمجهول في المستقبل."],
+["She is used to ___ early.",["get up","getting up","got up","gets up"],1,"be used to + فعل-ing."],
+["'Reluctant' means ___.",["eager","unwilling","certain","polite"],1,"Reluctant يعني متردد/مش عايز."]],
+C1:[["Hardly ___ the door when the phone rang.",["I had closed","had I closed","I closed","did I close"],1,"Inversion بعد Hardly."],
+["The committee recommended that the plan ___ immediately.",["is adopted","be adopted","adopts","adopted"],1,"Subjunctive: be adopted."],
+["His argument, ___ convincing at first, fell apart.",["albeit","despite","whereas","moreover"],0,"Albeit = وإن كان."],
+["She has an ___ for detail.",["ear","eye","nose","hand"],1,"an eye for detail."],
+["Not until the results came ___ the problem.",["they realised","did they realise","they did realise","realised they"],1,"Inversion بعد Not until."],
+["___ his inexperience, he handled it remarkably well.",["Given","Unless","Whereas","Lest"],0,"Given = بالنظر إلى."],
+["The findings ___ doubt on the earlier theory.",["cast","throw away","make","put up"],0,"cast doubt on تعبير ثابت."],
+["'Meticulous' means ___.",["careless","very careful and precise","hurried","ordinary"],1,"Meticulous يعني دقيق جدًا."]]
+};
+var STEPS=[
+{icon:"🗓️",title:"خطة الأسبوع",desc:"امشِ على جدول مستواك يوم بيوم.",target:"#plans"},
+{icon:"📘",title:"قواعد مستواك",desc:"درس القواعد الخاص بمستواك بس.",target:"#grammar"},
+{icon:"📚",title:"قصة مستواك",desc:"اقرأ واسمع وجاوب وسجّل قراءتك.",target:"#stories"},
+{icon:"🎬",title:"فيديو مستواك",desc:"اتفرج وكرر ورا المتحدث.",target:"#videos"},
+{icon:"🎤",title:"اتكلم وسجّل",desc:"محادثة صوتية بصوتك.",target:"#conversation"}];
+function load(){try{var s=JSON.parse(localStorage.getItem("mt-library-path-v1")||"null");if(s&&s.current)return s}catch(e){}
+ return{current:"A1",unlocked:["A1"],passed:{},best:{},steps:{},focus:true,awards:{},placement:""}}
+var store=load();
+if(LEVELS.indexOf(store.current)<0)store.current="A1";
+if(!store.unlocked||!store.unlocked.length)store.unlocked=["A1"];
+store.passed=store.passed||{};store.best=store.best||{};store.steps=store.steps||{};store.awards=store.awards||{};
+if(typeof store.focus!=="boolean")store.focus=true;
+function save(){try{localStorage.setItem("mt-library-path-v1",JSON.stringify(store))}catch(e){}}
+function idx(l){return LEVELS.indexOf(l)}
+function isUnlocked(l){return store.unlocked.indexOf(l)>-1}
+function maxUnlocked(){var m=0;LEVELS.forEach(function(l,i){if(isUnlocked(l))m=i});return m}
+function nextLevel(l){return LEVELS[idx(l)+1]||""}
+function lockMsg(l){var p=LEVELS[idx(l)-1];return "🔒 مستوى "+l+" مقفول. عدّي اختبار مستوى "+p+" بنسبة "+PASS_PCT+"% على الأقل عشان يفتح."}
+function idiomLevel(l){return l==="A1"?"":(l==="C1"?"B2":l)}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+
+function renderPath(){
+ var passedCount=LEVELS.filter(function(l){return store.passed[l]}).length;
+ $("#pathOverall").textContent="أنجزت "+passedCount+" من 5 مستويات";
+ $("#pathLevels").innerHTML=LEVELS.map(function(l){
+  var locked=!isUnlocked(l),passed=!!store.passed[l],cur=l===store.current;
+  var state=locked?"🔒 مقفول":passed?"✅ ناجح":cur?"🎯 مستواك الحالي":"مفتوح";
+  var best=store.best[l]?(" · أحسن نتيجة "+store.best[l].score+"/"+store.best[l].total):"";
+  return '<button type="button" class="path-level'+(cur?" current":"")+(passed?" passed":"")+(locked?" locked":"")+'" data-path-level="'+l+'" aria-pressed="'+cur+'" title="'+(locked?esc(lockMsg(l)):"اختار مستوى "+l)+'">'+
+  '<span class="pl en">'+l+'</span>'+NAMES[l]+'<small>'+state+best+'</small></button>'}).join("");
+ $$("#pathLevels [data-path-level]").forEach(function(b){b.addEventListener("click",function(){
+  var l=b.getAttribute("data-path-level");
+  if(!isUnlocked(l)){toast(lockMsg(l));return}
+  applyLevel(l,true);
+ })});
+ var l=store.current,p=(typeof PLANS!=="undefined"&&PLANS[l])?PLANS[l]:null;
+ var doneSteps=(store.steps[l]||[]);
+ var doneCount=doneSteps.filter(Boolean).length+(store.passed[l]?1:0);
+ var pct=Math.round(doneCount/6*100);
+ var nx=nextLevel(l);
+ $("#pathPanel").innerHTML=
+  '<div class="path-head"><h3 style="margin:0">🎯 أنت دلوقتي في مستوى <span class="en">'+l+'</span> — '+NAMES[l]+'</h3>'+
+  '<span class="tag teal">'+(p?esc(p.weeks):"")+'</span></div>'+
+  (p?'<p style="margin:8px 0">'+esc(p.goal)+'</p>':'')+
+  '<div class="bar" role="progressbar" aria-label="تقدم مستوى '+l+'" aria-valuenow="'+pct+'"><i style="width:'+pct+'%"></i></div>'+
+  '<p style="margin:8px 0"><b>تقدمك في '+l+': '+pct+'%</b> ('+doneCount+' من 6)'+
+  (store.passed[l]?' · ✅ نجحت في اختبار المستوى'+(nx?' ومستوى '+nx+' مفتوح':' — خلصت كل المستويات 🏆'):
+   nx?' · اختبار الفتح تحت: هات '+PASS_PCT+'% عشان تفتح '+nx:' · اختبار الإنهاء تحت')+'</p>'+
+  '<div class="path-steps">'+STEPS.map(function(s,i){
+   var done=!!doneSteps[i];
+   return '<div class="path-step'+(done?" done":"")+'"><div class="num">'+(done?"✓":(i+1))+'</div>'+
+   '<h3>'+s.icon+' '+s.title+'</h3><p>'+s.desc+'</p>'+
+   '<div class="path-actions"><a class="btn btn-navy btn-sm" href="'+s.target+'">افتح الخطوة</a>'+
+   '<button type="button" class="btn '+(done?"btn-ghost":"btn-gold")+' btn-sm" data-step-done="'+i+'">'+(done?"خلصت ✓":"علّم خلصت")+'</button></div></div>'}).join("")+
+  '<div class="path-step'+(store.passed[l]?" done":"")+'"><div class="num">'+(store.passed[l]?"✓":"6")+'</div>'+
+  '<h3>🏁 اختبار فتح المستوى</h3><p>8 أسئلة من مستوى '+l+'. النجاح من '+PASS_PCT+'% (6 من 8)'+(nx?' ويفتح '+nx:' ويكمل المسار')+'.</p>'+
+  '<div class="path-actions"><button type="button" class="btn btn-gold btn-sm" id="startGateBtn">'+(store.passed[l]?"عيد الاختبار":"ابدأ الاختبار")+'</button></div></div></div>';
+ $$("#pathPanel [data-step-done]").forEach(function(b){b.addEventListener("click",function(){
+  var i=+b.getAttribute("data-step-done");
+  store.steps[l]=store.steps[l]||[];store.steps[l][i]=!store.steps[l][i];save();renderPath();
+  if(store.steps[l][i])toast("أحسنت! خطوة خلصت في مستوى "+l);
+ })});
+ var sg=$("#startGateBtn");if(sg)sg.addEventListener("click",function(){startGate();$("#gateBox").scrollIntoView({behavior:"smooth"})});
+ $("#focusToggle").checked=!!store.focus;
+}
+function renderGateIntro(){
+ var l=store.current,nx=nextLevel(l),best=store.best[l];
+ $("#gateBox").innerHTML='<h3>🏁 اختبار مستوى <span class="en">'+l+'</span>'+(nx?' — عشان تفتح <span class="en">'+nx+'</span>':' — اختبار إنهاء المسار')+'</h3>'+
+ '<p>8 أسئلة، سؤال سؤال بتصحيح فوري وشرح. <b>النجاح: '+PASS_PCT+'% على الأقل (6 من 8).</b> لو ما نجحتش، راجع خطوات مستواك وعيد الاختبار — المحاولات مفتوحة.</p>'+
+ (best?'<p><span class="tag gold">أحسن نتيجة: '+best.score+' من '+best.total+' ('+best.pct+'%)</span></p>':'')+
+ (store.passed[l]?'<p><span class="tag green">✅ أنت ناجح في المستوى ده'+(nx?' و'+nx+' مفتوح':'')+'</span></p>':'')+
+ '<button type="button" class="btn btn-gold" id="gateStart">ابدأ اختبار '+l+'</button>';
+ $("#gateStart").addEventListener("click",startGate);
+}
+var gate=null;
+function startGate(){
+ var l=store.current;
+ gate={level:l,qs:shuffle(GATE[l]),i:0,right:0,answered:false};
+ renderGateQ();
+}
+function renderGateQ(){
+ var q=gate.qs[gate.i];
+ $("#gateBox").innerHTML='<div class="path-head"><h3 style="margin:0">🏁 اختبار <span class="en">'+gate.level+'</span></h3><span class="tag teal">السؤال '+(gate.i+1)+' من '+gate.qs.length+'</span></div>'+
+ '<div class="bar" style="margin:12px 0"><i style="width:'+(gate.i/gate.qs.length*100)+'%"></i></div>'+
+ '<h3 class="gate-q en">'+esc(q[0])+'</h3>'+
+ q[1].map(function(o,oi){return '<button type="button" class="opt en" data-gate-opt="'+oi+'">'+String.fromCharCode(65+oi)+'. '+esc(o)+'</button>'}).join("")+
+ '<div class="game-feedback" id="gateFeedback" aria-live="polite"></div><div class="path-actions" id="gateActions"></div>';
+ $$("#gateBox [data-gate-opt]").forEach(function(b){b.addEventListener("click",function(){
+  if(gate.answered)return;gate.answered=true;
+  var oi=+b.getAttribute("data-gate-opt"),ok=oi===q[2];if(ok)gate.right++;
+  $$("#gateBox [data-gate-opt]").forEach(function(x,xi){x.disabled=true;if(xi===q[2])x.classList.add("right");else if(xi===oi)x.classList.add("wrong")});
+  var fb=$("#gateFeedback");fb.className="game-feedback show "+(ok?"good":"bad");
+  fb.innerHTML=(ok?"✅ صح! ":"❌ غلط. الإجابة الصح: <b class='en'>"+esc(q[1][q[2]])+"</b> ")+esc(q[3]);
+  $("#gateActions").innerHTML='<button type="button" class="btn btn-gold" id="gateNext">'+(gate.i+1<gate.qs.length?"السؤال اللي بعده":"شوف النتيجة")+'</button>';
+  $("#gateNext").addEventListener("click",function(){gate.i++;gate.answered=false;
+   if(gate.i<gate.qs.length)renderGateQ();else finishGate();});
+ })});
+}
+function finishGate(){
+ var l=gate.level,total=gate.qs.length,score=gate.right,pct=Math.round(score/total*100),pass=pct>=PASS_PCT,nx=nextLevel(l);
+ if(!store.best[l]||score>store.best[l].score)store.best[l]={score:score,total:total,pct:pct};
+ if(typeof state!=="undefined")state.exams["اختبار فتح مستوى "+l]=score+"/"+total;
+ var unlockedNow=false;
+ if(pass){
+  store.passed[l]={score:score,total:total,pct:pct,date:new Date().toISOString().slice(0,10)};
+  if(nx&&!isUnlocked(nx)){store.unlocked.push(nx);unlockedNow=true}
+  var ak="gate-"+l;if(!store.awards[ak]){store.awards[ak]=1;if(typeof addPoints==="function")addPoints(30,"نجحت في اختبار مستوى "+l)}
+ }
+ save();renderPath();applyLocks();applyFocus();
+ $("#gateBox").innerHTML='<div style="text-align:center"><div style="font-size:56px">'+(pass?"🏆":"💪")+'</div>'+
+ '<h3>نتيجتك في اختبار <span class="en">'+l+'</span>: '+score+' من '+total+' ('+pct+'%)</h3>'+
+ (pass?'<p><b>مبروك يا بطل!</b> '+(nx?'مستوى <span class="en">'+nx+'</span> اتفتح 🔓':'خلصت كل مستويات المكتبة 🏆')+'</p>'
+      :'<p>لسه ما وصلتش لحد النجاح '+PASS_PCT+'% (6 من 8)، فمستوى '+(nx||"")+' لسه مقفول 🔒. راجع خطوات '+l+' وعيد الاختبار.</p>')+
+ '<div class="path-actions" style="justify-content:center">'+
+ (pass&&nx?'<button type="button" class="btn btn-gold" id="goNextLevel">ابدأ مستوى '+nx+' ▶</button>':'')+
+ '<button type="button" class="btn btn-ghost" id="gateRetry">عيد الاختبار</button>'+
+ '<a class="btn btn-teal" href="#path">ارجع لمساري</a></div></div>';
+ $("#gateRetry").addEventListener("click",startGate);
+ var gn=$("#goNextLevel");if(gn)gn.addEventListener("click",function(){applyLevel(nx,true);$("#path").scrollIntoView({behavior:"smooth"})});
+ if(unlockedNow)toast("🔓 اتفتح مستوى "+nx+"! مبروك يا بطل");
+}
+function chipLock(chip,locked,label){
+ if(!chip)return;
+ chip.disabled=!!locked;chip.setAttribute("aria-disabled",locked?"true":"false");
+ if(locked){chip.title=lockMsg(label);if(chip.textContent.indexOf("🔒")<0)chip.textContent=chip.textContent.trim()+" 🔒"}
+ else{chip.removeAttribute("title");chip.textContent=chip.textContent.replace(/\s*🔒\s*$/,"")}
+}
+function applyLocks(){
+ $$("#planChips [data-plan]").forEach(function(c){var l=c.getAttribute("data-plan");chipLock(c,!isUnlocked(l),l)});
+ $$("#storyChips [data-story-level]").forEach(function(c){var l=c.getAttribute("data-story-level");chipLock(c,!isUnlocked(l),l)});
+ $$("#videoChips [data-vf]").forEach(function(c){var f=c.getAttribute("data-vf");
+  if(LEVELS.indexOf(f)>-1)chipLock(c,!isUnlocked(f),f);
+  else if(f==="all")chipLock(c,!!store.focus,store.current);
+  else if(f==="kids")chipLock(c,!!store.focus&&store.current!=="A1","A1");});
+ $$("#idiomChips [data-idiom-level]").forEach(function(c){var f=c.getAttribute("data-idiom-level");
+  if(f==="all")chipLock(c,!!store.focus||!isUnlocked("B2"),"B2");
+  else chipLock(c,!isUnlocked(f)||(store.focus&&f!==idiomLevel(store.current)),f);});
+ var rf=$("#resFilter");
+ if(rf)$$("option",rf).forEach(function(o){if(LEVELS.indexOf(o.value)>-1)o.disabled=!isUnlocked(o.value)});
+ filterGrammar();pruneVideos();pruneResources();
+}
+function filterGrammar(){
+ $$("#grammarBox details").forEach(function(d){
+  var tag=d.querySelector(".tag"),l=tag?tag.textContent.trim():"";
+  var show=store.focus?l===store.current:isUnlocked(l);
+  d.classList.toggle("hidden",!show);
+ });
+}
+function pruneVideos(){
+ if(!store.focus)return;
+ $$("#videoGrid .vid").forEach(function(card){
+  var lvl=card.querySelector(".lvl"),t=lvl?lvl.textContent.trim():"";
+  if(t!==store.current)card.remove();
+ });
+}
+function pruneResources(){
+ var grid=$("#resGrid");if(!grid)return;
+ $$(".card",grid).forEach(function(card){
+  var tag=card.querySelector(".tag"),t=tag?tag.textContent.trim():"";
+  var lv=t.split(/\s+/).filter(function(x){return LEVELS.indexOf(x)>-1});
+  if(lv.length&&lv.every(function(x){return !isUnlocked(x)}))card.remove();
+  else if(store.focus&&lv.length&&lv.indexOf(store.current)<0)card.remove();
+ });
+ var empty=$("#resEmpty");if(empty)empty.classList.toggle("hidden",grid.children.length>0);
+}
+function applyFocus(){
+ var f=!!store.focus,l=store.current;
+ function show(id,on){var el=document.getElementById(id);if(el)el.classList.toggle("hidden",!on);
+  $$('nav.links a[href="#'+id+'"]').forEach(function(a){a.classList.toggle("hidden",!on)});}
+ show("kids",!f||l==="A1");
+ show("honor",!f);
+ show("exams",!f);
+ show("idioms",!f||!!idiomLevel(l));
+ show("certificate",!f||!!store.passed[l]||(typeof state!=="undefined"&&!!state.level));
+ applyLocks();
+}
+function applyLevel(l,announce){
+ if(!isUnlocked(l)){toast(lockMsg(l));return false}
+ store.current=l;save();
+ if(typeof setPlan==="function")setPlan(l);
+ if(typeof setVideoFilter==="function")setVideoFilter(l);
+ var il=idiomLevel(l);
+ if(il&&typeof setIdioms==="function")setIdioms(il);
+ var storyChip=$('#storyChips [data-story-level="'+l+'"]');
+ if(storyChip&&!storyChip.classList.contains("on"))storyChip.click();
+ var rf=$("#resFilter");
+ if(rf){rf.value=l;if(typeof renderRes==="function")renderRes()}
+ renderPath();renderGateIntro();applyFocus();
+ if(typeof resetGameForLevel==="function")resetGameForLevel();
+ if(announce)toast("🎯 مسارك دلوقتي: مستوى "+l+" — "+NAMES[l]);
+ return true;
+}
+$("#focusToggle").addEventListener("change",function(){
+ store.focus=this.checked;save();applyLevel(store.current,false);
+ toast(store.focus?"وضع التركيز شغال: محتوى "+store.current+" بس":"عرض كل المكتبة (المستويات المقفولة لسه مقفولة 🔒)");
+});
+document.addEventListener("click",function(e){
+ var plan=e.target.closest("[data-plan]"),story=e.target.closest("[data-story-level]"),
+     vf=e.target.closest("[data-vf]"),idiom=e.target.closest("[data-idiom-level]"),
+     exam=e.target.closest("[data-exam]");
+ function block(l){e.preventDefault();e.stopPropagation();toast(lockMsg(l));$("#path").scrollIntoView({behavior:"smooth"})}
+ if(plan&&!isUnlocked(plan.getAttribute("data-plan")))return block(plan.getAttribute("data-plan"));
+ if(story&&!isUnlocked(story.getAttribute("data-story-level")))return block(story.getAttribute("data-story-level"));
+ if(vf){var f=vf.getAttribute("data-vf");
+  if(LEVELS.indexOf(f)>-1&&!isUnlocked(f))return block(f);
+  if(store.focus&&f==="all"){e.preventDefault();e.stopPropagation();if(typeof setVideoFilter==="function")setVideoFilter(store.current);applyLocks();return}
+  if(store.focus&&f==="kids"&&store.current!=="A1"){e.preventDefault();e.stopPropagation();toast("قسم الأطفال لمستوى A1 في وضع التركيز");return}
+  setTimeout(function(){pruneVideos();applyLocks()},60);}
+ if(idiom){var g=idiom.getAttribute("data-idiom-level");
+  if((g==="all"&&(store.focus||!isUnlocked("B2")))||(g!=="all"&&(!isUnlocked(g)||(store.focus&&g!==idiomLevel(store.current))))){
+   e.preventDefault();e.stopPropagation();
+   var il=idiomLevel(store.current);
+   if(il&&typeof setIdioms==="function"){setIdioms(il);applyLocks()}
+   else toast("الـIdioms بتبدأ من مستوى A2 — خلّص A1 الأول 🔒");
+   return}}
+ if(exam){var need={grammar:"A2",vocab:"A1",reading:"B1"}[exam.getAttribute("data-exam")];
+  if(need&&!isUnlocked(need))return block(need);}
+},true);
+["storyChips","videoGrid","resGrid"].forEach(function(id){
+ var el=document.getElementById(id);if(!el||!window.MutationObserver)return;
+ var busy=false;
+ new MutationObserver(function(){if(busy)return;busy=true;setTimeout(function(){applyLocks();busy=false},30)})
+  .observe(el,{childList:true,subtree:false});
+});
+/* placement test unlocks up to the student's level */
+setInterval(function(){
+ if(typeof state==="undefined"||!state.level||LEVELS.indexOf(state.level)<0)return;
+ if(idx(state.level)>maxUnlocked()){
+  LEVELS.forEach(function(l,i){if(i<=idx(state.level)&&!isUnlocked(l))store.unlocked.push(l);
+   if(i<idx(state.level)&&!store.passed[l])store.passed[l]={via:"placement",date:new Date().toISOString().slice(0,10)}});
+  store.placement=state.level;save();
+  applyLevel(state.level,false);
+  toast("🔓 اختبار تحديد المستوى فتح لك لحد مستوى "+state.level);
+ }
+},900);
+if(typeof reportText==="function"){
+ var _reportText=reportText;
+ reportText=function(){
+  var passed=LEVELS.filter(function(l){return store.passed[l]}).join(", ")||"لسه";
+  return _reportText()+"\nمسار المستويات: الحالي "+store.current+" · المفتوح "+store.unlocked.join(", ")+" · الناجح فيه "+passed;
+ };
+}
+if(typeof RES!=="undefined"){
+ RES.push(["مسار المستويات المقفول A1–C1","plan","A1 A2 B1 B2 C1","مستوى واحد في كل مرة، والمستوى اللي بعده يفتح بعد اختبار 75%.","#path"],
+ ["ألعاب مغامرة بالأسئلة","games","A1 A2 B1 B2 C1","مطاردة جبنة ومغامرة مكعبات ومعركة كلمات بأسئلة مستواك.","#adventure-games"]);
+}
+/* ---------- adventure quiz games (original) ---------- */
+var gameType="chase",game=null;
+function gameQuestions(n){
+ var pool=[];
+ if(typeof PLAN_QUIZ!=="undefined"&&PLAN_QUIZ[store.current])pool=pool.concat(PLAN_QUIZ[store.current]);
+ pool=pool.concat(GATE[store.current]);
+ return shuffle(pool).slice(0,n);
+}
+function startGame(type){
+ gameType=type;
+ $$("[data-game-tab]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-game-tab")===type)});
+ var n=type==="battle"?12:10;
+ game={type:type,level:store.current,qs:gameQuestions(n),i:0,right:0,answered:false,over:false,
+  mouse:2,cat:0,steps:0,hearts:3,gems:0,opponents:9,health:100};
+ renderGame();
+}
+function resetGameForLevel(){startGame(gameType)}
+function gameStage(){
+ if(game.type==="chase"){
+  var cells="";
+  for(var i=0;i<12;i++){
+   var icon=i===11?"🧀":(i===game.mouse?"🐭":(i===game.cat?"🐱":""));
+   cells+='<div class="chase-cell'+(i===11?" goal":"")+'">'+icon+'</div>';
+  }
+  return '<div class="game-stage"><b>🐭 وصّل الفأر للجبنة قبل ما القط يمسكه!</b>'+
+  '<p style="margin:4px 0">صح: الفأر يتقدم خطوتين · غلط: القط يتقدم 3 خطوات</p>'+
+  '<div class="chase-track">'+cells+'</div></div>';
+ }
+ if(game.type==="block"){
+  var cells2="";
+  for(var j=0;j<10;j++){
+   var cls=j<game.steps?"done":(j===9?"grass":"");
+   var ic=j===game.steps?"🧑‍🚀":(j===9?"🏰":(j<game.steps?"💎":"🧱"));
+   cells2+='<div class="block-cell '+cls+(j===game.steps?" hero":"")+'">'+ic+'</div>';
+  }
+  return '<div class="game-stage"><b>🧱 ابني طريق المكعبات واجمع الجواهر لحد القلعة!</b>'+
+  '<p style="margin:4px 0">❤️ القلوب: '+"❤️".repeat(Math.max(0,game.hearts))+"🖤".repeat(Math.max(0,3-game.hearts))+
+  ' · 💎 الجواهر: '+game.gems+' · الخطوات: '+game.steps+'/8</p>'+
+  '<div class="block-path">'+cells2+'</div></div>';
+ }
+ var zone=Math.max(12,100-(12-game.qs.length+game.i)*7);
+ return '<div class="game-stage"><b>🎯 معركة الكلمات: خليك آخر واحد واقف!</b>'+
+ '<div class="zone" style="width:'+zone+'%"></div>'+
+ '<div class="battle-stats"><div><b>'+game.opponents+'</b>منافس باقي</div>'+
+ '<div><b>'+game.health+'</b>صحتك ❤️</div><div><b>'+game.right+'</b>إجابة صح ✅</div></div>'+
+ '<p style="margin:8px 0 0">صح: تطلّع منافس بره · غلط: صحتك تنقص 25</p></div>';
+}
+function gameTitle(){return{chase:"🐭 مطاردة الجبنة",block:"🧱 مغامرة المكعبات",battle:"🎯 معركة الكلمات"}[game.type]}
+function renderGame(){
+ if(!game){startGame(gameType);return}
+ if(game.over){renderGameEnd();return}
+ var q=game.qs[game.i];
+ $("#gameBox").innerHTML='<div class="path-head"><h3 style="margin:0">'+gameTitle()+'</h3>'+
+ '<span class="tag gold">مستوى <span class="en">'+game.level+'</span> · سؤال '+(game.i+1)+' من '+game.qs.length+'</span></div>'+
+ gameStage()+
+ '<h3 class="game-q en">'+esc(q[0])+'</h3>'+
+ q[1].map(function(o,oi){return '<button type="button" class="opt en" data-game-opt="'+oi+'">'+String.fromCharCode(65+oi)+'. '+esc(o)+'</button>'}).join("")+
+ '<div class="game-feedback" id="gameFeedback" aria-live="polite"></div><div class="path-actions" id="gameActions"></div>';
+ $$("#gameBox [data-game-opt]").forEach(function(b){b.addEventListener("click",function(){
+  if(game.answered)return;game.answered=true;
+  var oi=+b.getAttribute("data-game-opt"),ok=oi===q[2];if(ok)game.right++;
+  if(game.type==="chase"){if(ok)game.mouse=Math.min(11,game.mouse+2);else game.cat=Math.min(11,game.cat+3)}
+  if(game.type==="block"){if(ok){game.steps++;game.gems++}else game.hearts--}
+  if(game.type==="battle"){if(ok)game.opponents=Math.max(0,game.opponents-1);else game.health=Math.max(0,game.health-25)}
+  $$("#gameBox [data-game-opt]").forEach(function(x,xi){x.disabled=true;if(xi===q[2])x.classList.add("right");else if(xi===oi)x.classList.add("wrong")});
+  var stage=$("#gameBox .game-stage");if(stage)stage.outerHTML=gameStage();
+  var fb=$("#gameFeedback");fb.className="game-feedback show "+(ok?"good":"bad");
+  fb.innerHTML=(ok?"✅ صح! تقدّمت في اللعبة. ":"❌ غلط. الإجابة الصح: <b class='en'>"+esc(q[1][q[2]])+"</b> ")+esc(q[3]||"");
+  var won=(game.type==="chase"&&game.mouse>=11)||(game.type==="block"&&game.steps>=8)||(game.type==="battle"&&game.opponents<=0);
+  var lost=(game.type==="chase"&&game.cat>=game.mouse)||(game.type==="block"&&game.hearts<=0)||(game.type==="battle"&&game.health<=0);
+  game.won=won;game.over=won||lost||game.i+1>=game.qs.length;
+  $("#gameActions").innerHTML='<button type="button" class="btn btn-gold" id="gameNext">'+(game.over?"شوف نتيجة اللعبة":"السؤال اللي بعده")+'</button>';
+  $("#gameNext").addEventListener("click",function(){game.i++;game.answered=false;renderGame()});
+ })});
+}
+function renderGameEnd(){
+ var won=!!game.won;
+ if(won){var ak="game-"+game.type+"-"+game.level;
+  if(!store.awards[ak]){store.awards[ak]=1;save();if(typeof addPoints==="function")addPoints(30,"كسبت "+gameTitle()+" مستوى "+game.level)}}
+ $("#gameBox").innerHTML='<div style="text-align:center"><div style="font-size:56px">'+(won?"🏆":"💪")+'</div>'+
+ '<h3>'+(won?"كسبت يا بطل!":"قربت جدًا يا بطل!")+'</h3>'+gameStage()+
+ '<p>إجابات صح: <b>'+game.right+'</b> من '+(game.i)+' · مستوى <span class="en">'+game.level+'</span></p>'+
+ '<div class="path-actions" style="justify-content:center"><button type="button" class="btn btn-gold" id="gameRetry">العب تاني</button>'+
+ '<a class="btn btn-teal" href="#path">ارجع لمساري</a></div></div>';
+ $("#gameRetry").addEventListener("click",function(){startGame(gameType)});
+}
+$$("[data-game-tab]").forEach(function(b){b.addEventListener("click",function(){startGame(b.getAttribute("data-game-tab"))})});
+/* ---------- PWA install ---------- */
+var deferredInstall=null;
+function isStandalone(){return (window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true}
+function refreshInstallBtn(){
+ var b=$("#installAppBtn");if(!b)return;
+ b.textContent=isStandalone()?"✅ المكتبة متثبتة كتطبيق":"📲 ثبّت المكتبة كتطبيق";
+}
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferredInstall=e;refreshInstallBtn()});
+window.addEventListener("appinstalled",function(){deferredInstall=null;refreshInstallBtn();toast("✅ اتثبتت المكتبة كتطبيق")});
+$("#installAppBtn").addEventListener("click",function(){
+ if(isStandalone()){toast("المكتبة متثبتة وبتشتغل كتطبيق ✅");return}
+ if(deferredInstall){
+  deferredInstall.prompt();
+  deferredInstall.userChoice.then(function(c){
+   if(c&&c.outcome==="accepted")toast("بيتثبت التطبيق…");
+   deferredInstall=null;refreshInstallBtn();
+  }).catch(function(){});
+ }else{
+  var p=$("#installPanel");p.classList.remove("hidden");p.scrollIntoView({behavior:"smooth"});
+ }
+});
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){
+ window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+}
+refreshInstallBtn();
+applyLevel(store.current,false);
+})();
+</script>
+<!-- MT-PATH-GAMES-PWA-END -->
 
 </body>
 </html>
