@@ -545,6 +545,67 @@ nav.links a{padding:7px 8px;font-size:14px}
 <!-- MT-FLUENCY-END -->
 </main>
 
+<section id="more-fun" style="max-width:1100px;margin:30px auto;padding:20px">
+<h2>🚀 مغامرات جديدة</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div class="creative-card"><h3>🤖 محادثة صوتية مع AI</h3><p id="aiChat">اضغط واتكلم إنجليزي، وهرد عليك صوت وكتابة.</p><button class="btn btn-gold" id="aiTalk">🎤 اتكلم</button> <button class="btn" id="aiStart">ابدأ المحادثة</button><p id="aiYou"></p></div>
+<div class="creative-card"><h3>👥 تحدي صاحبك</h3><p>ابعت لينك التحدي لصاحبك وشوف مين يجيب نقاط أكتر.</p><button class="btn btn-gold" id="challengeBtn">🔗 اعمل لينك تحدي وشاركه</button><p id="challengeOut"></p></div>
+<div class="creative-card"><h3>📖 قصة تفاعلية</h3><p id="storyText">Omar found a golden key in the park. What should he do?</p><div id="storyBtns"></div></div>
+<div class="creative-card"><h3>🎬 كلمات من الأفلام والأغاني</h3><p>عبارات أصلية بروح الأفلام والأغاني، اسمع وكرر:</p><div id="moviePhrases"></div></div>
+<div class="creative-card"><h3>📝 امتحان أسبوعي وشهادة</h3><p id="weeklyQ">اضغط ابدأ الامتحان الأسبوعي (5 أسئلة).</p><div id="weeklyBtns"></div><button class="btn btn-gold" id="weeklyStart">ابدأ الامتحان</button><div id="weeklyCert"></div></div>
+<div class="creative-card"><h3>🔔 كلمة وتحدي كل يوم</h3><p id="dailyWord"></p><button class="btn btn-gold" id="notifyBtn">🔔 فعّل إشعار يومي</button><p id="notifyOut">الإشعار بيظهر وانت فاتح الموقع/التطبيق، والمتصفح ممكن يطلب سماح.</p></div>
+</div></section>
+
+<section id="hero-plus" style="max-width:1100px;margin:30px auto;padding:20px">
+<h2>🔐 تحديات البطل Hero Challenges</h2>
+<p>غرفة هروب، نطق يومي، مسابقة برمز، خطة على هدفك، وأخطاء المصريين الشائعة — كله في مكان واحد.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+
+<div class="creative-card"><h3>🔐 غرفة الهروب الإنجليزية</h3>
+<p id="hpEscapeIntro">حل 4 أقفال بالإنجليزي واجمع كود الهروب قبل ما الوقت يخلص!</p>
+<p id="hpEscapeQ">اضغط ابدأ عشان تدخل الغرفة.</p>
+<div id="hpEscapeBtns"></div>
+<p id="hpEscapeOut"></p>
+<button class="btn btn-gold" id="hpEscapeStart">🚪 ادخل غرفة الهروب</button>
+<button class="btn" id="hpEscapeHint">💡 تلميح</button></div>
+
+<div class="creative-card"><h3>🎤 تحدي النطق اليومي</h3>
+<p>جملة النهاردة:</p><p><b id="hpPronSentence" dir="ltr"></b></p>
+<p id="hpPronMeaning"></p>
+<button class="btn" id="hpPronListen">🔊 اسمع</button>
+<button class="btn" id="hpPronSlow">🐢 اسمع بطيء</button>
+<button class="btn btn-gold" id="hpPronRecord">🎤 سجل صوتك</button>
+<div id="hpPronOut"></div>
+<button class="btn" id="hpPronDone">✅ عملت تحدي النهاردة</button>
+<p id="hpPronStreak"></p></div>
+
+<div class="creative-card"><h3>🏆 مسابقة مباشرة برمز</h3>
+<p>اعمل غرفة مسابقة وشارك الرمز، أو ادخل برمز صاحبك والعبوا على نفس الأسئلة. النتائج بتتسجل على الجهاز ده.</p>
+<button class="btn btn-gold" id="hpQuizCreate">🎲 اعمل رمز مسابقة</button>
+<p id="hpQuizCodeOut"></p>
+<input id="hpQuizJoinCode" placeholder="اكتب رمز المسابقة" maxlength="6" style="padding:10px;border-radius:10px;width:70%;text-transform:uppercase">
+<button class="btn" id="hpQuizJoin">ادخل المسابقة</button>
+<p id="hpQuizQ"></p><div id="hpQuizBtns"></div>
+<div id="hpQuizBoard"></div></div>
+
+<div class="creative-card"><h3>🎯 خطة حسب هدفك</h3>
+<p>اختار هدفك وامشِ على خطة 7 أيام، وعلّم على اللي خلصته:</p>
+<button class="btn" data-hpgoal="travel">✈️ سفر</button>
+<button class="btn" data-hpgoal="work">💼 شغل</button>
+<button class="btn" data-hpgoal="uni">🎓 جامعة</button>
+<div id="hpGoalPlan"></div></div>
+
+<div class="creative-card"><h3>🇪🇬 أخطاء شائعة للمصريين</h3>
+<p>اضغط على الجملة الغلط عشان تشوف الصح وليه:</p>
+<div id="hpMistakes"></div></div>
+
+<div class="creative-card"><h3>🎙️ مفردات بصوت مستر محمود</h3>
+<p>كلمات مهمة هتسمعها بصوت مستر محمود طارق نفسه قريبًا. لحد ما التسجيلات تجهز، اسمع النطق من الزر:</p>
+<div id="hpTeacherVocab"></div>
+<p>🎧 مكان التسجيلات الصوتية جاهز — أول ما مستر محمود يسجل، الصوت هيبقى هنا.</p></div>
+
+</div></section>
+
 <footer><div class="wrap">
 <div class="grid g3">
 <div><div class="footer-teacher"><span class="teacher-photo" role="img" aria-label="صورة مستر محمود طارق"></span><b class="en" style="font-size:20px">Mr. Mahmoud Tarek</b></div><p>From Zero to Hero — with Mr. Mahmoud Tarek — خطة واضحة لكل مستوى، وتدريب يومي على المهارات الأربع لحد ما تتكلم بثقة.</p><p class="footer-wa">واتساب السعودية 🇸🇦 <a href="https://wa.me/966575112439" target="_blank" rel="noopener"><span class="en">0575112439</span></a><br>واتساب مصر 🇪🇬 <a href="https://wa.me/201001457554" target="_blank" rel="noopener"><span class="en">01001457554</span></a></p></div>
@@ -2099,49 +2160,7 @@ function renderCertificate(){
   '<p>قد أتم اختبار تحديد المستوى وحقق مستوى</p><div class="level en">'+esc(d.level)+'</div>'+
   '<p>الدرجة: <b>'+esc(d.score)+'</b>'+(d.age?' &nbsp;·&nbsp; السن: <b>'+esc(d.age)+'</b>':'')+' &nbsp;·&nbsp; النقاط: <b>'+d.points+'</b></p>'+
   '<p>التاريخ: '+esc(d.date)+'</p><p style="margin-top:44px"><b>Mr. Mahmoud Tarek</b><br>English Teacher<br><span class="en">0575112439 · 01001457554</span></p></div>'+
-  '<script>window.onload=function(){setTimeout(function(){window.print()},350)}<\/script><section id="more-fun" style="max-width:1100px;margin:30px auto;padding:20px">
-<h2>🚀 مغامرات جديدة</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-<div class="creative-card"><h3>🤖 محادثة صوتية مع AI</h3><p id="aiChat">اضغط واتكلم إنجليزي، وهرد عليك صوت وكتابة.</p><button class="btn btn-gold" id="aiTalk">🎤 اتكلم</button> <button class="btn" id="aiStart">ابدأ المحادثة</button><p id="aiYou"></p></div>
-<div class="creative-card"><h3>👥 تحدي صاحبك</h3><p>ابعت لينك التحدي لصاحبك وشوف مين يجيب نقاط أكتر.</p><button class="btn btn-gold" id="challengeBtn">🔗 اعمل لينك تحدي وشاركه</button><p id="challengeOut"></p></div>
-<div class="creative-card"><h3>📖 قصة تفاعلية</h3><p id="storyText">Omar found a golden key in the park. What should he do?</p><div id="storyBtns"></div></div>
-<div class="creative-card"><h3>🎬 كلمات من الأفلام والأغاني</h3><p>عبارات أصلية بروح الأفلام والأغاني، اسمع وكرر:</p><div id="moviePhrases"></div></div>
-<div class="creative-card"><h3>📝 امتحان أسبوعي وشهادة</h3><p id="weeklyQ">اضغط ابدأ الامتحان الأسبوعي (5 أسئلة).</p><div id="weeklyBtns"></div><button class="btn btn-gold" id="weeklyStart">ابدأ الامتحان</button><div id="weeklyCert"></div></div>
-<div class="creative-card"><h3>🔔 كلمة وتحدي كل يوم</h3><p id="dailyWord"></p><button class="btn btn-gold" id="notifyBtn">🔔 فعّل إشعار يومي</button><p id="notifyOut">الإشعار بيظهر وانت فاتح الموقع/التطبيق، والمتصفح ممكن يطلب سماح.</p></div>
-</div></section>
-<script>
-(function(){
-function $(s){return document.querySelector(s)}
-function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-var aiStep=0,aiQs=["Hello hero! What is your name?","Nice to meet you! Where are you from?","Great! What do you like doing in your free time?","Awesome! What is your dream job?","You did great today, hero! See you tomorrow!"];
-$('#aiStart').onclick=function(){aiStep=0;$('#aiChat').textContent=aiQs[0];say(aiQs[0])};
-$('#aiTalk').onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('#aiYou').textContent='المتصفح مش داعم التعرف على الصوت، اكتب ردك في بالك وكمل بالزر.';aiStep=Math.min(aiStep+1,aiQs.length-1);$('#aiChat').textContent=aiQs[aiStep];say(aiQs[aiStep]);return}
-var r=new SR();r.lang='en-US';r.onresult=function(e){var t=e.results[0][0].transcript;$('#aiYou').textContent='You said: '+t;aiStep=Math.min(aiStep+1,aiQs.length-1);$('#aiChat').textContent=aiQs[aiStep];say(aiQs[aiStep])};r.onerror=function(){$('#aiYou').textContent='اضغط سماح / Allow للميكروفون وحاول تاني.'};r.start()};
-$('#challengeBtn').onclick=function(){var score=localStorage.getItem('mt-points')||'0';var url=location.origin+location.pathname+'?challenge='+encodeURIComponent(score)+'#more-fun';var txt='تحداني في From Zero to Hero! أنا جبت '+score+' نقطة، تقدر تكسبني؟ '+url;
-if(navigator.share){navigator.share({title:'From Zero to Hero Challenge',text:txt,url:url}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(txt);$('#challengeOut').textContent='اتنسخ لينك التحدي، ابعته لصاحبك ✅'}else{$('#challengeOut').textContent=txt}};
-var ch=new URLSearchParams(location.search).get('challenge');if(ch)$('#challengeOut').textContent='صاحبك جاب '+ch+' نقطة! العب واكسبه 💪';
-var story=[["Omar found a golden key in the park. What should he do?",[["Open the old door","Behind the door, Omar found a library full of talking books! 📚 The End."],["Give it to the guard","The guard smiled: You are honest, hero! He gave Omar a treasure map. 🗺️ The End."],["Hide it in his bag","At night, the key glowed and whispered: Adventure awaits! ✨ The End."]]]];
-function renderStory(){$('#storyBtns').innerHTML='';story[0][1].forEach(function(o){var b=document.createElement('button');b.className='btn';b.style.margin='4px';b.textContent=o[0];b.onclick=function(){$('#storyText').textContent=o[1];say(o[1]);$('#storyBtns').innerHTML='<button class="btn btn-gold" onclick="location.hash=\'#more-fun\'" id="storyAgain">العب تاني</button>';document.getElementById('storyAgain').onclick=function(){$('#storyText').textContent=story[0][0];renderStory()}};$('#storyBtns').appendChild(b)})}
-renderStory();
-var phrases=[["We can do it, hero!","إحنا نقدر يا بطل!"],["Never give up on your dream.","متستسلمش لحلمك أبدًا."],["This is our moment to shine.","دي لحظتنا عشان نلمع."],["Take a deep breath and smile.","خد نفس عميق وابتسم."]];
-phrases.forEach(function(p){var d=document.createElement('div');d.innerHTML='<b>'+p[0]+'</b> — '+p[1]+' ';var b=document.createElement('button');b.className='btn btn-sm';b.textContent='🔊 اسمع';b.onclick=function(){say(p[0])};d.appendChild(b);$('#moviePhrases').appendChild(d)});
-var wq=[["She ___ happy today.",["is","are","am"],0],["I ___ to school every day.",["goes","go","going"],1],["Past of 'see' is ___.",["seed","saw","seen"],1],["Which is correct?",["He don't like tea.","He doesn't like tea.","He not like tea."],1],["'Brave' means ___.",["شجاع","سريع","سعيد"],0]],wi=0,wscore=0;
-function weekly(){if(wi>=wq.length){var name='Hero';try{var prof=JSON.parse(localStorage.getItem('mt-library-profile')||'{}');name=prof.name||name}catch(e){}
-$('#weeklyQ').textContent='نتيجتك: '+wscore+' من '+wq.length;$('#weeklyBtns').innerHTML='';
-$('#weeklyCert').innerHTML='<div style="border:3px solid gold;padding:16px;text-align:center;border-radius:16px"><h3>🎓 شهادة امتحان أسبوعي</h3><p>'+name+'</p><p>Score: '+wscore+'/'+wq.length+'</p><p>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><button class="btn" onclick="window.print()">🖨️ اطبع الشهادة</button>';return}
-$('#weeklyQ').textContent=(wi+1)+'. '+wq[wi][0];$('#weeklyBtns').innerHTML='';
-wq[wi][1].forEach(function(o,i){var b=document.createElement('button');b.className='btn';b.style.margin='4px';b.textContent=o;b.onclick=function(){if(i===wq[wi][2])wscore++;wi++;weekly()};$('#weeklyBtns').appendChild(b)})}
-$('#weeklyStart').onclick=function(){wi=0;wscore=0;$('#weeklyCert').innerHTML='';weekly()};
-var words=[["brave","شجاع","سجل جملة فيها brave"],["journey","رحلة","اتكلم عن رحلة بتحلم بيها"],["shine","يلمع","قول 3 حاجات بتخليك تلمع"],["challenge","تحدي","العب سباق 60 ثانية"],["dream","حلم","سجل حلمك بالإنجليزي"]];
-var day=Math.floor(Date.now()/86400000)%words.length;
-$('#dailyWord').innerHTML='كلمة النهاردة: <b>'+words[day][0]+'</b> — '+words[day][1]+'<br>تحدي النهاردة: '+words[day][2];
-$('#notifyBtn').onclick=function(){localStorage.setItem('mt-daily-notify','1');
-if('Notification' in window){Notification.requestPermission().then(function(p){$('#notifyOut').textContent=p==='granted'?'اتفعّل ✅ هنفكرك بكلمة وتحدي كل يوم وانت فاتح التطبيق.':'اضغط سماح للإشعارات من المتصفح.';if(p==='granted')new Notification('From Zero to Hero',{body:'كلمة النهاردة: '+words[day][0]+' — '+words[day][2]})})}else{$('#notifyOut').textContent='المتصفح مش داعم الإشعارات، افتح الموقع كل يوم للتحدي.'}};
-if(localStorage.getItem('mt-daily-notify')==='1'&&'Notification' in window&&Notification.permission==='granted'&&localStorage.getItem('mt-notify-day')!=String(day)){localStorage.setItem('mt-notify-day',String(day));new Notification('From Zero to Hero',{body:'كلمة النهاردة: '+words[day][0]})}
-})();
-</script>
-
-</body></html>');
+  '<script>window.onload=function(){setTimeout(function(){window.print()},350)}<\/script></body></html>');
   w.document.close();
   awardOnce("certificate-"+d.level+"-"+todayKey(),10,"عملت شهادة المستوى");
  });
@@ -2660,49 +2679,7 @@ function renderMissions(){$("#missionsCard").innerHTML="<h3>🎯 مهام من �
 function renderStar(){var honor=load("mt-library-honor-v1",{entries:[]});if(!honor||!Array.isArray(honor.entries))honor={entries:[]};var top=honor.entries.slice().sort(function(a,b){return b.points-a.points})[0];
  var name=top?top.name:((($("#pName")||{}).value)||"بطل الأسبوع"),pts=top?top.points:points();
  $("#starCard").innerHTML="<h3>⭐ نجم الأسبوع</h3><div class='star-cert'><div style='font-size:54px'>🏆</div><p>شهادة نجم الأسبوع</p><h3>"+esc(name)+"</h3><p>"+pts+" نقطة · استمر يا بطل 💪</p><p class='mut'>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><div class='path-actions'><button class='btn btn-gold btn-sm' id='printStar'>🖨️ اطبع الشهادة</button><a class='btn btn-ghost btn-sm' href='#honor'>لوحة الشرف</a></div>";
- $("#printStar").onclick=function(){var w=window.open("","_blank");w.document.write("<html dir='rtl'><head><title>نجم الأسبوع</title></head><body style='font-family:Arial;text-align:center;padding:60px'><div style='border:6px double #c99700;border-radius:24px;padding:50px'><div style='font-size:80px'>🏆</div><h1>شهادة نجم الأسبوع</h1><h2>"+esc(name)+"</h2><p>"+pts+" نقطة</p><p>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><script>window.onload=function(){print()}<\/script><section id="more-fun" style="max-width:1100px;margin:30px auto;padding:20px">
-<h2>🚀 مغامرات جديدة</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-<div class="creative-card"><h3>🤖 محادثة صوتية مع AI</h3><p id="aiChat">اضغط واتكلم إنجليزي، وهرد عليك صوت وكتابة.</p><button class="btn btn-gold" id="aiTalk">🎤 اتكلم</button> <button class="btn" id="aiStart">ابدأ المحادثة</button><p id="aiYou"></p></div>
-<div class="creative-card"><h3>👥 تحدي صاحبك</h3><p>ابعت لينك التحدي لصاحبك وشوف مين يجيب نقاط أكتر.</p><button class="btn btn-gold" id="challengeBtn">🔗 اعمل لينك تحدي وشاركه</button><p id="challengeOut"></p></div>
-<div class="creative-card"><h3>📖 قصة تفاعلية</h3><p id="storyText">Omar found a golden key in the park. What should he do?</p><div id="storyBtns"></div></div>
-<div class="creative-card"><h3>🎬 كلمات من الأفلام والأغاني</h3><p>عبارات أصلية بروح الأفلام والأغاني، اسمع وكرر:</p><div id="moviePhrases"></div></div>
-<div class="creative-card"><h3>📝 امتحان أسبوعي وشهادة</h3><p id="weeklyQ">اضغط ابدأ الامتحان الأسبوعي (5 أسئلة).</p><div id="weeklyBtns"></div><button class="btn btn-gold" id="weeklyStart">ابدأ الامتحان</button><div id="weeklyCert"></div></div>
-<div class="creative-card"><h3>🔔 كلمة وتحدي كل يوم</h3><p id="dailyWord"></p><button class="btn btn-gold" id="notifyBtn">🔔 فعّل إشعار يومي</button><p id="notifyOut">الإشعار بيظهر وانت فاتح الموقع/التطبيق، والمتصفح ممكن يطلب سماح.</p></div>
-</div></section>
-<script>
-(function(){
-function $(s){return document.querySelector(s)}
-function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-var aiStep=0,aiQs=["Hello hero! What is your name?","Nice to meet you! Where are you from?","Great! What do you like doing in your free time?","Awesome! What is your dream job?","You did great today, hero! See you tomorrow!"];
-$('#aiStart').onclick=function(){aiStep=0;$('#aiChat').textContent=aiQs[0];say(aiQs[0])};
-$('#aiTalk').onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('#aiYou').textContent='المتصفح مش داعم التعرف على الصوت، اكتب ردك في بالك وكمل بالزر.';aiStep=Math.min(aiStep+1,aiQs.length-1);$('#aiChat').textContent=aiQs[aiStep];say(aiQs[aiStep]);return}
-var r=new SR();r.lang='en-US';r.onresult=function(e){var t=e.results[0][0].transcript;$('#aiYou').textContent='You said: '+t;aiStep=Math.min(aiStep+1,aiQs.length-1);$('#aiChat').textContent=aiQs[aiStep];say(aiQs[aiStep])};r.onerror=function(){$('#aiYou').textContent='اضغط سماح / Allow للميكروفون وحاول تاني.'};r.start()};
-$('#challengeBtn').onclick=function(){var score=localStorage.getItem('mt-points')||'0';var url=location.origin+location.pathname+'?challenge='+encodeURIComponent(score)+'#more-fun';var txt='تحداني في From Zero to Hero! أنا جبت '+score+' نقطة، تقدر تكسبني؟ '+url;
-if(navigator.share){navigator.share({title:'From Zero to Hero Challenge',text:txt,url:url}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(txt);$('#challengeOut').textContent='اتنسخ لينك التحدي، ابعته لصاحبك ✅'}else{$('#challengeOut').textContent=txt}};
-var ch=new URLSearchParams(location.search).get('challenge');if(ch)$('#challengeOut').textContent='صاحبك جاب '+ch+' نقطة! العب واكسبه 💪';
-var story=[["Omar found a golden key in the park. What should he do?",[["Open the old door","Behind the door, Omar found a library full of talking books! 📚 The End."],["Give it to the guard","The guard smiled: You are honest, hero! He gave Omar a treasure map. 🗺️ The End."],["Hide it in his bag","At night, the key glowed and whispered: Adventure awaits! ✨ The End."]]]];
-function renderStory(){$('#storyBtns').innerHTML='';story[0][1].forEach(function(o){var b=document.createElement('button');b.className='btn';b.style.margin='4px';b.textContent=o[0];b.onclick=function(){$('#storyText').textContent=o[1];say(o[1]);$('#storyBtns').innerHTML='<button class="btn btn-gold" onclick="location.hash=\'#more-fun\'" id="storyAgain">العب تاني</button>';document.getElementById('storyAgain').onclick=function(){$('#storyText').textContent=story[0][0];renderStory()}};$('#storyBtns').appendChild(b)})}
-renderStory();
-var phrases=[["We can do it, hero!","إحنا نقدر يا بطل!"],["Never give up on your dream.","متستسلمش لحلمك أبدًا."],["This is our moment to shine.","دي لحظتنا عشان نلمع."],["Take a deep breath and smile.","خد نفس عميق وابتسم."]];
-phrases.forEach(function(p){var d=document.createElement('div');d.innerHTML='<b>'+p[0]+'</b> — '+p[1]+' ';var b=document.createElement('button');b.className='btn btn-sm';b.textContent='🔊 اسمع';b.onclick=function(){say(p[0])};d.appendChild(b);$('#moviePhrases').appendChild(d)});
-var wq=[["She ___ happy today.",["is","are","am"],0],["I ___ to school every day.",["goes","go","going"],1],["Past of 'see' is ___.",["seed","saw","seen"],1],["Which is correct?",["He don't like tea.","He doesn't like tea.","He not like tea."],1],["'Brave' means ___.",["شجاع","سريع","سعيد"],0]],wi=0,wscore=0;
-function weekly(){if(wi>=wq.length){var name='Hero';try{var prof=JSON.parse(localStorage.getItem('mt-library-profile')||'{}');name=prof.name||name}catch(e){}
-$('#weeklyQ').textContent='نتيجتك: '+wscore+' من '+wq.length;$('#weeklyBtns').innerHTML='';
-$('#weeklyCert').innerHTML='<div style="border:3px solid gold;padding:16px;text-align:center;border-radius:16px"><h3>🎓 شهادة امتحان أسبوعي</h3><p>'+name+'</p><p>Score: '+wscore+'/'+wq.length+'</p><p>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><button class="btn" onclick="window.print()">🖨️ اطبع الشهادة</button>';return}
-$('#weeklyQ').textContent=(wi+1)+'. '+wq[wi][0];$('#weeklyBtns').innerHTML='';
-wq[wi][1].forEach(function(o,i){var b=document.createElement('button');b.className='btn';b.style.margin='4px';b.textContent=o;b.onclick=function(){if(i===wq[wi][2])wscore++;wi++;weekly()};$('#weeklyBtns').appendChild(b)})}
-$('#weeklyStart').onclick=function(){wi=0;wscore=0;$('#weeklyCert').innerHTML='';weekly()};
-var words=[["brave","شجاع","سجل جملة فيها brave"],["journey","رحلة","اتكلم عن رحلة بتحلم بيها"],["shine","يلمع","قول 3 حاجات بتخليك تلمع"],["challenge","تحدي","العب سباق 60 ثانية"],["dream","حلم","سجل حلمك بالإنجليزي"]];
-var day=Math.floor(Date.now()/86400000)%words.length;
-$('#dailyWord').innerHTML='كلمة النهاردة: <b>'+words[day][0]+'</b> — '+words[day][1]+'<br>تحدي النهاردة: '+words[day][2];
-$('#notifyBtn').onclick=function(){localStorage.setItem('mt-daily-notify','1');
-if('Notification' in window){Notification.requestPermission().then(function(p){$('#notifyOut').textContent=p==='granted'?'اتفعّل ✅ هنفكرك بكلمة وتحدي كل يوم وانت فاتح التطبيق.':'اضغط سماح للإشعارات من المتصفح.';if(p==='granted')new Notification('From Zero to Hero',{body:'كلمة النهاردة: '+words[day][0]+' — '+words[day][2]})})}else{$('#notifyOut').textContent='المتصفح مش داعم الإشعارات، افتح الموقع كل يوم للتحدي.'}};
-if(localStorage.getItem('mt-daily-notify')==='1'&&'Notification' in window&&Notification.permission==='granted'&&localStorage.getItem('mt-notify-day')!=String(day)){localStorage.setItem('mt-notify-day',String(day));new Notification('From Zero to Hero',{body:'كلمة النهاردة: '+words[day][0]})}
-})();
-</script>
-
-</body></html>");w.document.close()}}
+ $("#printStar").onclick=function(){var w=window.open("","_blank");w.document.write("<html dir='rtl'><head><title>نجم الأسبوع</title></head><body style='font-family:Arial;text-align:center;padding:60px'><div style='border:6px double #c99700;border-radius:24px;padding:50px'><div style='font-size:80px'>🏆</div><h1>شهادة نجم الأسبوع</h1><h2>"+esc(name)+"</h2><p>"+pts+" نقطة</p><p>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><script>window.onload=function(){print()}<\/script></body></html>");w.document.close()}}
 /* daily puzzle */
 var puzzles=[["apple","🍎 فاكهة حمرا أو خضرا"],["school","🏫 مكان التعلم"],["water","💧 بنشربه كل يوم"],["friend","👬 صاحبك"],["happy","😊 شعور جميل"],["book","📖 بنقراه"],["sun","☀️ بتطلع الصبح"],["cat","🐱 حيوان أليف"],["house","🏠 بنعيش فيه"],["music","🎵 بنسمعها"]];
 function renderPuzzle(msg){var p=puzzles[dayNum()%puzzles.length],done=store.puzzle[today()];
@@ -2820,16 +2797,6 @@ render();
 })();
 </script>
 
-<section id="more-fun" style="max-width:1100px;margin:30px auto;padding:20px">
-<h2>🚀 مغامرات جديدة</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-<div class="creative-card"><h3>🤖 محادثة صوتية مع AI</h3><p id="aiChat">اضغط واتكلم إنجليزي، وهرد عليك صوت وكتابة.</p><button class="btn btn-gold" id="aiTalk">🎤 اتكلم</button> <button class="btn" id="aiStart">ابدأ المحادثة</button><p id="aiYou"></p></div>
-<div class="creative-card"><h3>👥 تحدي صاحبك</h3><p>ابعت لينك التحدي لصاحبك وشوف مين يجيب نقاط أكتر.</p><button class="btn btn-gold" id="challengeBtn">🔗 اعمل لينك تحدي وشاركه</button><p id="challengeOut"></p></div>
-<div class="creative-card"><h3>📖 قصة تفاعلية</h3><p id="storyText">Omar found a golden key in the park. What should he do?</p><div id="storyBtns"></div></div>
-<div class="creative-card"><h3>🎬 كلمات من الأفلام والأغاني</h3><p>عبارات أصلية بروح الأفلام والأغاني، اسمع وكرر:</p><div id="moviePhrases"></div></div>
-<div class="creative-card"><h3>📝 امتحان أسبوعي وشهادة</h3><p id="weeklyQ">اضغط ابدأ الامتحان الأسبوعي (5 أسئلة).</p><div id="weeklyBtns"></div><button class="btn btn-gold" id="weeklyStart">ابدأ الامتحان</button><div id="weeklyCert"></div></div>
-<div class="creative-card"><h3>🔔 كلمة وتحدي كل يوم</h3><p id="dailyWord"></p><button class="btn btn-gold" id="notifyBtn">🔔 فعّل إشعار يومي</button><p id="notifyOut">الإشعار بيظهر وانت فاتح الموقع/التطبيق، والمتصفح ممكن يطلب سماح.</p></div>
-</div></section>
 <script>
 (function(){
 function $(s){return document.querySelector(s)}
@@ -2863,55 +2830,6 @@ if(localStorage.getItem('mt-daily-notify')==='1'&&'Notification' in window&&Noti
 </script>
 
 
-<section id="hero-plus" style="max-width:1100px;margin:30px auto;padding:20px">
-<h2>🔐 تحديات البطل Hero Challenges</h2>
-<p>غرفة هروب، نطق يومي، مسابقة برمز، خطة على هدفك، وأخطاء المصريين الشائعة — كله في مكان واحد.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
-
-<div class="creative-card"><h3>🔐 غرفة الهروب الإنجليزية</h3>
-<p id="hpEscapeIntro">حل 4 أقفال بالإنجليزي واجمع كود الهروب قبل ما الوقت يخلص!</p>
-<p id="hpEscapeQ">اضغط ابدأ عشان تدخل الغرفة.</p>
-<div id="hpEscapeBtns"></div>
-<p id="hpEscapeOut"></p>
-<button class="btn btn-gold" id="hpEscapeStart">🚪 ادخل غرفة الهروب</button>
-<button class="btn" id="hpEscapeHint">💡 تلميح</button></div>
-
-<div class="creative-card"><h3>🎤 تحدي النطق اليومي</h3>
-<p>جملة النهاردة:</p><p><b id="hpPronSentence" dir="ltr"></b></p>
-<p id="hpPronMeaning"></p>
-<button class="btn" id="hpPronListen">🔊 اسمع</button>
-<button class="btn" id="hpPronSlow">🐢 اسمع بطيء</button>
-<button class="btn btn-gold" id="hpPronRecord">🎤 سجل صوتك</button>
-<div id="hpPronOut"></div>
-<button class="btn" id="hpPronDone">✅ عملت تحدي النهاردة</button>
-<p id="hpPronStreak"></p></div>
-
-<div class="creative-card"><h3>🏆 مسابقة مباشرة برمز</h3>
-<p>اعمل غرفة مسابقة وشارك الرمز، أو ادخل برمز صاحبك والعبوا على نفس الأسئلة. النتائج بتتسجل على الجهاز ده.</p>
-<button class="btn btn-gold" id="hpQuizCreate">🎲 اعمل رمز مسابقة</button>
-<p id="hpQuizCodeOut"></p>
-<input id="hpQuizJoinCode" placeholder="اكتب رمز المسابقة" maxlength="6" style="padding:10px;border-radius:10px;width:70%;text-transform:uppercase">
-<button class="btn" id="hpQuizJoin">ادخل المسابقة</button>
-<p id="hpQuizQ"></p><div id="hpQuizBtns"></div>
-<div id="hpQuizBoard"></div></div>
-
-<div class="creative-card"><h3>🎯 خطة حسب هدفك</h3>
-<p>اختار هدفك وامشِ على خطة 7 أيام، وعلّم على اللي خلصته:</p>
-<button class="btn" data-hpgoal="travel">✈️ سفر</button>
-<button class="btn" data-hpgoal="work">💼 شغل</button>
-<button class="btn" data-hpgoal="uni">🎓 جامعة</button>
-<div id="hpGoalPlan"></div></div>
-
-<div class="creative-card"><h3>🇪🇬 أخطاء شائعة للمصريين</h3>
-<p>اضغط على الجملة الغلط عشان تشوف الصح وليه:</p>
-<div id="hpMistakes"></div></div>
-
-<div class="creative-card"><h3>🎙️ مفردات بصوت مستر محمود</h3>
-<p>كلمات مهمة هتسمعها بصوت مستر محمود طارق نفسه قريبًا. لحد ما التسجيلات تجهز، اسمع النطق من الزر:</p>
-<div id="hpTeacherVocab"></div>
-<p>🎧 مكان التسجيلات الصوتية جاهز — أول ما مستر محمود يسجل، الصوت هيبقى هنا.</p></div>
-
-</div></section>
 <script>
 (function(){
 function $(s){return document.querySelector(s)}
