@@ -506,13 +506,13 @@ nav.links a{padding:7px 8px;font-size:14px}
 <h2>مغامرتك الإبداعية <span class="en">Creative Adventure</span></h2>
 <p class="lead">شخصية تكبر معاك، خريطة كنز، سباق 60 ثانية، مقارنة نطق، مهام من الحياة، نجم الأسبوع، ولغز كل يوم.</p>
 <div class="creative-grid">
-<div class="creative-card companion" id="companionCard"></div>
-<div class="creative-card" id="treasureCard"></div>
-<div class="creative-card" id="timedCard"></div>
-<div class="creative-card" id="pronCompareCard"></div>
-<div class="creative-card" id="missionsCard"></div>
-<div class="creative-card" id="starCard"></div>
-<div class="creative-card" id="puzzleCard"></div>
+<div class="creative-card companion" id="companionCard"><h3>🐾 شخصيتك المرافقة</h3><div class="companion-face">🥚</div><p>اجمع نقاط عشان شخصيتك تكبر معاك.</p></div>
+<div class="creative-card" id="treasureCard"><h3>🗺️ خريطة الكنز</h3><p>كل مستوى جزيرة، والكنز في آخر الخريطة. <a class="btn btn-gold btn-sm" href="#path">افتح مساري</a></p></div>
+<div class="creative-card" id="timedCard"><h3>⏱️ سباق 60 ثانية</h3><p>جاوب أكبر عدد أسئلة صح قبل الوقت ما يخلص.</p></div>
+<div class="creative-card" id="pronCompareCard"><h3>🎤 قارن نطقك</h3><p class="en">Practice makes perfect.</p><p>اسمع النموذج وسجل صوتك وقارن.</p></div>
+<div class="creative-card" id="missionsCard"><h3>🎯 مهام من الحياة الحقيقية</h3><p>اطلب أكل، اسأل عن الطريق، وعرّف بنفسك بالإنجليزية.</p></div>
+<div class="creative-card" id="starCard"><h3>⭐ نجم الأسبوع</h3><p>شهادة لأعلى طالب نقاطًا في لوحة الشرف.</p></div>
+<div class="creative-card" id="puzzleCard"><h3>🧩 لغز اليوم</h3><p>رتّب الحروف واكتب الكلمة الإنجليزية الصح.</p></div>
 </div>
 </section>
 <!-- MT-CREATIVE-END -->
@@ -2543,6 +2543,10 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var store=load("mt-creative-v1",{bonus:0,missions:{},puzzle:{},bestTimed:0,pron:0});
+if(!store||typeof store!=="object")store={};
+store.bonus=+store.bonus||0;store.bestTimed=+store.bestTimed||0;
+if(!store.missions||typeof store.missions!=="object")store.missions={};
+if(!store.puzzle||typeof store.puzzle!=="object")store.puzzle={};
 function persist(){save("mt-creative-v1",store)}
 function basePoints(){var b=$("#pointsBadge"),n=b?parseInt((b.textContent||"").replace(/[^0-9]/g,""),10):0;return isNaN(n)?0:n}
 function points(){return basePoints()+(store.bonus||0)}
@@ -2557,7 +2561,7 @@ function renderCompanion(){var p=points(),cur=stages[0],next=null;stages.forEach
  $("#companionCard").innerHTML="<h3>🐾 شخصيتك المرافقة</h3><div class='companion-face'>"+cur[1]+"</div><h3>"+cur[2]+"</h3><p>"+cur[3]+"</p><p><b>"+p+" نقطة</b>"+(next?" · فاضل "+(next[0]-p)+" نقطة للمرحلة الجاية "+next[1]:" · وصلت لأعلى مرحلة 🏆")+"</p><div class='bar'><i style='width:"+pct+"%'></i></div><p class='mut'>كل نشاط في From Zero to Hero ونقاطه بيكبّر شخصيتك.</p>"}
 /* treasure */
 function renderTreasure(){var path=load("mt-library-path-v1",{}),levels=["A1","A2","B1","B2","C1"],icons=["🏝️","🌴","⛰️","🏰","👑"];
- var unlocked=path.unlocked||["A1"],passed=path.passed||[];
+ if(!path||typeof path!=="object")path={};var unlocked=Array.isArray(path.unlocked)?path.unlocked:["A1"],passed=Array.isArray(path.passed)?path.passed:[];
  $("#treasureCard").innerHTML="<h3>🗺️ خريطة الكنز</h3><p>كل مستوى جزيرة، والكنز في آخر الخريطة.</p><div class='islands'>"+levels.map(function(l,i){
   var cls=passed.indexOf(l)>-1?"done":(unlocked.indexOf(l)>-1?"open":"locked");
   return "<div class='island "+cls+"'><div style='font-size:36px'>"+(cls==="locked"?"🔒":icons[i])+"</div>"+l+"<br><small>"+(cls==="done"?"✅ خلصتها":cls==="open"?"⛵ أنت هنا":"مقفولة")+"</small></div>"}).join("")+"</div><p class='mut'>عدّي اختبار مستوى بنسبة 75% عشان تفتح الجزيرة اللي بعدها.</p><a class='btn btn-gold btn-sm' href='#path'>افتح مساري</a>"}
@@ -2610,7 +2614,7 @@ function renderMissions(){$("#missionsCard").innerHTML="<h3>🎯 مهام من �
  document.querySelectorAll("[data-mission-speak]").forEach(function(b){b.onclick=function(){speak(missions[+b.getAttribute("data-mission-speak")][1])}});
  document.querySelectorAll("[data-mission-done]").forEach(function(b){b.onclick=function(){var i=b.getAttribute("data-mission-done");if(!store.missions[i]){store.missions[i]=today();persist();renderMissions();award(10,"مهمة حقيقية")} }})}
 /* star of week */
-function renderStar(){var honor=load("mt-library-honor-v1",{entries:[]}),top=(honor.entries||[]).slice().sort(function(a,b){return b.points-a.points})[0];
+function renderStar(){var honor=load("mt-library-honor-v1",{entries:[]});if(!honor||!Array.isArray(honor.entries))honor={entries:[]};var top=honor.entries.slice().sort(function(a,b){return b.points-a.points})[0];
  var name=top?top.name:((($("#pName")||{}).value)||"بطل الأسبوع"),pts=top?top.points:points();
  $("#starCard").innerHTML="<h3>⭐ نجم الأسبوع</h3><div class='star-cert'><div style='font-size:54px'>🏆</div><p>شهادة نجم الأسبوع</p><h3>"+esc(name)+"</h3><p>"+pts+" نقطة · استمر يا بطل 💪</p><p class='mut'>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><div class='path-actions'><button class='btn btn-gold btn-sm' id='printStar'>🖨️ اطبع الشهادة</button><a class='btn btn-ghost btn-sm' href='#honor'>لوحة الشرف</a></div>";
  $("#printStar").onclick=function(){var w=window.open("","_blank");w.document.write("<html dir='rtl'><head><title>نجم الأسبوع</title></head><body style='font-family:Arial;text-align:center;padding:60px'><div style='border:6px double #c99700;border-radius:24px;padding:50px'><div style='font-size:80px'>🏆</div><h1>شهادة نجم الأسبوع</h1><h2>"+esc(name)+"</h2><p>"+pts+" نقطة</p><p>From Zero to Hero — with Mr. Mahmoud Tarek</p></div><script>window.onload=function(){print()}<\/script></body></html>");w.document.close()}}
@@ -2624,8 +2628,9 @@ function renderPuzzle(msg){var p=puzzles[dayNum()%puzzles.length],done=store.puz
  $("#puzzleCheck").onclick=function(){var v=($("#puzzleInput").value||"").trim().toLowerCase();
   if(v===p[0]){store.puzzle[today()]=1;persist();renderPuzzle("<p>🎉 صح يا بطل!</p>");speak(p[0]);award(15,"لغز اليوم")}
   else $("#puzzleMsg").innerHTML="<p>مش دي، حاول تاني 💪</p>"}}}
-renderCompanion();renderTreasure();renderTimed();renderPron();renderMissions();renderStar();renderPuzzle();
-setInterval(function(){renderCompanion();renderTreasure();renderStar()},15000);
+function safeRender(fn){try{fn()}catch(e){if(window.console)console.warn("creative card",e)}}
+[renderCompanion,renderTreasure,renderTimed,renderPron,renderMissions,renderStar,renderPuzzle].forEach(safeRender);
+setInterval(function(){[renderCompanion,renderTreasure,renderStar].forEach(safeRender)},15000);
 })();
 </script>
 <script>
