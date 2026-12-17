@@ -176,7 +176,8 @@ nav.links a{padding:7px 8px;font-size:14px}
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="teacher-photo" role="img" aria-label="صورة مستر محمود طارق"></span><span>From Zero to Hero<small class="en">From Zero to Hero — with Mr. Mahmoud Tarek</small></span></a>
 <nav class="links" aria-label="أقسام From Zero to Hero">
-<a href="#path">🎯 مساري</a><a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#challenge">تحدي 30 يوم</a><a href="#stories">القصص</a><a href="#games">الألعاب</a><a href="#adventure-games">مغامرات 🎮</a><a href="#creative">✨ إبداعي</a><a href="#daily-life">🌍 معايشة يومية</a><a href="#fluency">🗣️ طلاقة يومية</a><a href="#more-fun">🚀 مغامرات جديدة</a><a href="#certificate">الشهادة</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
+<a href="#path">🎯 مساري</a><a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#challenge">تحدي 30 يوم</a><a href="#stories">القصص</a><a href="#games">الألعاب</a><a href="#adventure-games">مغامرات 🎮</a><a href="#creative">✨ إبداعي</a><a href="#daily-life">🌍 معايشة يومية</a><a href="#fluency">🗣️ طلاقة يومية</a><a href="#more-fun">🚀 مغامرات جديدة</a>
+<a href="#hero-plus">🔐 تحديات البطل</a><a href="#certificate">الشهادة</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
 </nav>
 <span class="points" id="pointsBadge">النقاط: 0</span>
 </div></header>
@@ -2861,5 +2862,158 @@ if(localStorage.getItem('mt-daily-notify')==='1'&&'Notification' in window&&Noti
 })();
 </script>
 
+
+<section id="hero-plus" style="max-width:1100px;margin:30px auto;padding:20px">
+<h2>🔐 تحديات البطل Hero Challenges</h2>
+<p>غرفة هروب، نطق يومي، مسابقة برمز، خطة على هدفك، وأخطاء المصريين الشائعة — كله في مكان واحد.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+
+<div class="creative-card"><h3>🔐 غرفة الهروب الإنجليزية</h3>
+<p id="hpEscapeIntro">حل 4 أقفال بالإنجليزي واجمع كود الهروب قبل ما الوقت يخلص!</p>
+<p id="hpEscapeQ">اضغط ابدأ عشان تدخل الغرفة.</p>
+<div id="hpEscapeBtns"></div>
+<p id="hpEscapeOut"></p>
+<button class="btn btn-gold" id="hpEscapeStart">🚪 ادخل غرفة الهروب</button>
+<button class="btn" id="hpEscapeHint">💡 تلميح</button></div>
+
+<div class="creative-card"><h3>🎤 تحدي النطق اليومي</h3>
+<p>جملة النهاردة:</p><p><b id="hpPronSentence" dir="ltr"></b></p>
+<p id="hpPronMeaning"></p>
+<button class="btn" id="hpPronListen">🔊 اسمع</button>
+<button class="btn" id="hpPronSlow">🐢 اسمع بطيء</button>
+<button class="btn btn-gold" id="hpPronRecord">🎤 سجل صوتك</button>
+<div id="hpPronOut"></div>
+<button class="btn" id="hpPronDone">✅ عملت تحدي النهاردة</button>
+<p id="hpPronStreak"></p></div>
+
+<div class="creative-card"><h3>🏆 مسابقة مباشرة برمز</h3>
+<p>اعمل غرفة مسابقة وشارك الرمز، أو ادخل برمز صاحبك والعبوا على نفس الأسئلة. النتائج بتتسجل على الجهاز ده.</p>
+<button class="btn btn-gold" id="hpQuizCreate">🎲 اعمل رمز مسابقة</button>
+<p id="hpQuizCodeOut"></p>
+<input id="hpQuizJoinCode" placeholder="اكتب رمز المسابقة" maxlength="6" style="padding:10px;border-radius:10px;width:70%;text-transform:uppercase">
+<button class="btn" id="hpQuizJoin">ادخل المسابقة</button>
+<p id="hpQuizQ"></p><div id="hpQuizBtns"></div>
+<div id="hpQuizBoard"></div></div>
+
+<div class="creative-card"><h3>🎯 خطة حسب هدفك</h3>
+<p>اختار هدفك وامشِ على خطة 7 أيام، وعلّم على اللي خلصته:</p>
+<button class="btn" data-hpgoal="travel">✈️ سفر</button>
+<button class="btn" data-hpgoal="work">💼 شغل</button>
+<button class="btn" data-hpgoal="uni">🎓 جامعة</button>
+<div id="hpGoalPlan"></div></div>
+
+<div class="creative-card"><h3>🇪🇬 أخطاء شائعة للمصريين</h3>
+<p>اضغط على الجملة الغلط عشان تشوف الصح وليه:</p>
+<div id="hpMistakes"></div></div>
+
+<div class="creative-card"><h3>🎙️ مفردات بصوت مستر محمود</h3>
+<p>كلمات مهمة هتسمعها بصوت مستر محمود طارق نفسه قريبًا. لحد ما التسجيلات تجهز، اسمع النطق من الزر:</p>
+<div id="hpTeacherVocab"></div>
+<p>🎧 مكان التسجيلات الصوتية جاهز — أول ما مستر محمود يسجل، الصوت هيبقى هنا.</p></div>
+
+</div></section>
+<script>
+(function(){
+function $(s){return document.querySelector(s)}
+function say(t,rate){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function addPoints(n){try{var v=parseInt(localStorage.getItem('mt-points')||'0',10)||0;localStorage.setItem('mt-points',String(v+n))}catch(e){}}
+
+/* Escape room */
+var locks=[
+ {q:"🔒 القفل 1: She ___ from Egypt.",opts:["is","are","am"],a:0,digit:"7",hint:"She بتاخد is."},
+ {q:"🔒 القفل 2: I went to school ___ bus.",opts:["by","on foot of","with a"],a:0,digit:"3",hint:"وسيلة المواصلات: by bus."},
+ {q:"🔒 القفل 3: Past of 'buy' is ___.",opts:["buyed","bought","buys"],a:1,digit:"9",hint:"Buy فعل شاذ."},
+ {q:"🔒 القفل 4: Which is correct?",opts:["I am agree with you.","I agree with you.","I agreeing you."],a:1,digit:"1",hint:"Agree فعل، مش صفة."}
+],ei=0,ecode="",etimer=null,etime=0;
+function escapeStep(){
+ if(ei>=locks.length){clearInterval(etimer);$('#hpEscapeQ').innerHTML='🎉 هربت يا بطل! كود الهروب: <b dir="ltr">'+ecode+'</b> في '+etime+' ثانية.';$('#hpEscapeBtns').innerHTML='';addPoints(30);try{localStorage.setItem('hp-escape-best',String(Math.min(etime,parseInt(localStorage.getItem('hp-escape-best')||'9999',10))))}catch(e){}return}
+ var L=locks[ei];$('#hpEscapeQ').textContent=L.q+'  (الكود لحد دلوقتي: '+(ecode||'----')+')';$('#hpEscapeBtns').innerHTML='';
+ L.opts.forEach(function(o,i){var b=document.createElement('button');b.className='btn';b.style.margin='4px';b.textContent=o;b.onclick=function(){if(i===L.a){ecode+=L.digit;ei++;$('#hpEscapeOut').textContent='✅ القفل فتح!';escapeStep()}else{$('#hpEscapeOut').textContent='❌ القفل لسه مقفول، جرب تاني.'}};$('#hpEscapeBtns').appendChild(b)});
+}
+$('#hpEscapeStart').onclick=function(){ei=0;ecode="";etime=0;clearInterval(etimer);etimer=setInterval(function(){etime++},1000);$('#hpEscapeOut').textContent='⏱️ الوقت شغال…';escapeStep()};
+$('#hpEscapeHint').onclick=function(){$('#hpEscapeOut').textContent='💡 '+(ei<locks.length?locks[ei].hint:'خلصت!')};
+
+/* Daily pronunciation */
+var pron=[["I can speak English with confidence.","أقدر أتكلم إنجليزي بثقة."],["Practice makes progress every day.","التدريب بيصنع تقدم كل يوم."],["Where is the nearest station, please?","فين أقرب محطة من فضلك؟"],["I would like a cup of tea, please.","عايز كوباية شاي من فضلك."],["My dream is to travel around the world.","حلمي أسافر حول العالم."],["Thank you for your help, I really appreciate it.","شكرًا على مساعدتك، مقدرها جدًا."],["Learning English opens many doors.","تعلم الإنجليزي بيفتح أبواب كتير."]];
+var pday=Math.floor(Date.now()/86400000)%pron.length;
+$('#hpPronSentence').textContent=pron[pday][0];$('#hpPronMeaning').textContent=pron[pday][1];
+$('#hpPronListen').onclick=function(){say(pron[pday][0],.95)};
+$('#hpPronSlow').onclick=function(){say(pron[pday][0],.6)};
+var hpRec=null,hpChunks=[];
+$('#hpPronRecord').onclick=function(){
+ var btn=this;
+ if(hpRec&&hpRec.state==='recording'){hpRec.stop();return}
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){$('#hpPronOut').innerHTML='<p>المتصفح مش داعم التسجيل هنا، كرر بصوت عالي وسجل من موبايلك.</p>';return}
+ navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+  hpChunks=[];hpRec=new MediaRecorder(stream);
+  hpRec.ondataavailable=function(e){hpChunks.push(e.data)};
+  hpRec.onstop=function(){stream.getTracks().forEach(function(t){t.stop()});btn.textContent='🎤 سجل صوتك';var url=URL.createObjectURL(new Blob(hpChunks,{type:'audio/webm'}));$('#hpPronOut').innerHTML='<p>اسمع تسجيلك وقارنه بالنموذج:</p><audio controls src="'+url+'"></audio>'};
+  hpRec.start();btn.textContent='⏹️ وقّف التسجيل';$('#hpPronOut').innerHTML='<p>🔴 بيسجل… كرر الجملة</p>';
+ }).catch(function(){$('#hpPronOut').innerHTML='<p>اضغط سماح / Allow للميكروفون، أو فعّله من إعدادات الموقع 🔒</p>'});
+};
+function pronStreak(){try{var d=JSON.parse(localStorage.getItem('hp-pron')||'{}');$('#hpPronStreak').textContent='🔥 أيام تحدي النطق: '+(d.count||0)}catch(e){}}
+pronStreak();
+$('#hpPronDone').onclick=function(){try{var today=new Date().toDateString();var d=JSON.parse(localStorage.getItem('hp-pron')||'{}');if(d.last!==today){d.count=(d.count||0)+1;d.last=today;localStorage.setItem('hp-pron',JSON.stringify(d));addPoints(10);$('#hpPronOut').innerHTML='<p>✅ برافو يا بطل! +10 نقاط</p>'}else{$('#hpPronOut').innerHTML='<p>عملت تحدي النهاردة خلاص ✅ تعالى بكرة لجملة جديدة.</p>'}}catch(e){}pronStreak()};
+
+/* Live quiz by code (local) */
+var quiz=[["Choose: He ___ football every Friday.",["play","plays","playing"],1],["'Quickly' is an ___ .",["adjective","adverb","noun"],1],["I have lived here ___ 2020.",["for","since","from"],1],["Opposite of 'brave' is ___.",["cowardly","strong","happy"],0],["Which is correct?",["She doesn't likes coffee.","She doesn't like coffee.","She not like coffee."],1]];
+var qi=0,qscore=0,qcode="";
+function quizBoard(){try{var b=JSON.parse(localStorage.getItem('hp-quiz-board')||'[]');if(!b.length){$('#hpQuizBoard').innerHTML='';return}$('#hpQuizBoard').innerHTML='<h4>🏆 نتائج المسابقات على الجهاز ده</h4>'+b.slice(-5).reverse().map(function(x){return '<p>'+x.name+' — رمز '+x.code+' — '+x.score+'/'+quiz.length+'</p>'}).join('')}catch(e){}}
+quizBoard();
+function quizStep(){
+ if(qi>=quiz.length){var name='Hero';try{name=(JSON.parse(localStorage.getItem('mt-library-profile')||'{}').name)||name}catch(e){}
+  $('#hpQuizQ').textContent='🎉 خلصت المسابقة! نتيجتك '+qscore+' من '+quiz.length+' (رمز '+qcode+')';$('#hpQuizBtns').innerHTML='';
+  try{var b=JSON.parse(localStorage.getItem('hp-quiz-board')||'[]');b.push({name:name,code:qcode,score:qscore});localStorage.setItem('hp-quiz-board',JSON.stringify(b))}catch(e){}
+  addPoints(qscore*5);quizBoard();return}
+ $('#hpQuizQ').textContent=(qi+1)+'. '+quiz[qi][0];$('#hpQuizBtns').innerHTML='';
+ quiz[qi][1].forEach(function(o,i){var btn=document.createElement('button');btn.className='btn';btn.style.margin='4px';btn.textContent=o;btn.onclick=function(){if(i===quiz[qi][2])qscore++;qi++;quizStep()};$('#hpQuizBtns').appendChild(btn)});
+}
+function startQuiz(code){qcode=code;qi=0;qscore=0;$('#hpQuizCodeOut').innerHTML='رمز المسابقة: <b dir="ltr">'+code+'</b> — شاركه مع صحابك عشان يدخلوا بيه.';quizStep()}
+$('#hpQuizCreate').onclick=function(){var c='';var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';for(var i=0;i<6;i++)c+=chars[Math.floor(Math.random()*chars.length)];try{localStorage.setItem('hp-quiz-room-'+c,'1')}catch(e){}startQuiz(c)};
+$('#hpQuizJoin').onclick=function(){var c=($('#hpQuizJoinCode').value||'').trim().toUpperCase();if(c.length<4){$('#hpQuizQ').textContent='اكتب رمز المسابقة الأول.';return}startQuiz(c)};
+
+/* Goal plans */
+var goals={
+ travel:["✈️ عبارات المطار والجوازات","🏨 حجز فندق وطلبات الغرفة","🗺️ اسأل عن الطريق والمواصلات","🍽️ اطلب أكل في مطعم","🛍️ تسوق واسأل عن الأسعار","🚕 تاكسي واتجاهات","🎤 سجل نفسك: رحلة أحلامك"],
+ work:["💼 عرّف بنفسك في الشغل","📧 اكتب إيميل مهني قصير","🤝 عبارات الاجتماعات","📞 مكالمة شغل بالإنجليزي","🧑‍💼 أسئلة الانترفيو الشائعة","📊 اعرض فكرتك في دقيقة","🎤 سجل نفسك: ليه أنت مناسب للوظيفة؟"],
+ uni:["🎓 عبارات المحاضرات والجامعة","📚 كلمات أكاديمية أساسية","✍️ اكتب فقرة رأي قصيرة","🔬 لخص محاضرة في 5 جمل","❓ اسأل الدكتور سؤال","👥 نقاش مع زمايلك","🎤 سجل نفسك: تخصصك وهدفك"]
+};
+function renderGoal(g){
+ var done={};try{done=JSON.parse(localStorage.getItem('hp-goal-'+g)||'{}')}catch(e){}
+ $('#hpGoalPlan').innerHTML='<h4>خطة 7 أيام</h4>'+goals[g].map(function(t,i){return '<label style="display:block;margin:6px 0"><input type="checkbox" data-hpday="'+i+'" '+(done[i]?'checked':'')+'> يوم '+(i+1)+': '+t+'</label>'}).join('');
+ Array.prototype.forEach.call($('#hpGoalPlan').querySelectorAll('input'),function(cb){cb.onchange=function(){try{var d=JSON.parse(localStorage.getItem('hp-goal-'+g)||'{}');d[cb.getAttribute('data-hpday')]=cb.checked;localStorage.setItem('hp-goal-'+g,JSON.stringify(d));if(cb.checked)addPoints(5)}catch(e){}}});
+}
+Array.prototype.forEach.call(document.querySelectorAll('[data-hpgoal]'),function(b){b.onclick=function(){renderGoal(b.getAttribute('data-hpgoal'))}});
+renderGoal('travel');
+
+/* Egyptian mistakes */
+var mistakes=[
+ ["I am agree with you.","I agree with you.","Agree فعل، فمش بنحط am قبلها."],
+ ["I have 25 years.","I am 25 years old.","العمر بالإنجليزي بـ am/is/are مش have."],
+ ["He don't like tea.","He doesn't like tea.","مع he/she/it بنستخدم doesn't."],
+ ["I need informations.","I need information.","Information اسم لا يُعد، مفيهاش s."],
+ ["She is married with a doctor.","She is married to a doctor.","Married بتاخد to مش with."],
+ ["Let's discuss about the plan.","Let's discuss the plan.","Discuss بتاخد مفعول على طول من غير about."],
+ ["I did a mistake.","I made a mistake.","بنقول make a mistake مش do."]
+];
+mistakes.forEach(function(m){
+ var d=document.createElement('div');d.style.margin='8px 0';
+ d.innerHTML='<button class="btn" dir="ltr">❌ '+m[0]+'</button><p style="display:none">✅ <b dir="ltr">'+m[1]+'</b><br>'+m[2]+' <button class="btn btn-sm">🔊 اسمع الصح</button></p>';
+ d.querySelector('button').onclick=function(){var p=d.querySelector('p');p.style.display=p.style.display==='none'?'block':'none'};
+ d.querySelector('p button').onclick=function(){say(m[1])};
+ $('#hpMistakes').appendChild(d);
+});
+
+/* Teacher voice vocab placeholder */
+var vocab=[["confidence","ثقة"],["journey","رحلة"],["brave","شجاع"],["achieve","يحقق"],["opportunity","فرصة"],["improve","يتحسن / يطوّر"]];
+vocab.forEach(function(v){
+ var d=document.createElement('div');d.style.margin='8px 0';
+ d.innerHTML='<b dir="ltr">'+v[0]+'</b> — '+v[1]+' ';
+ var t=document.createElement('button');t.className='btn btn-sm';t.textContent='🎙️ بصوت مستر محمود (قريبًا)';t.disabled=true;t.title='التسجيل الصوتي جاي قريبًا';
+ var b=document.createElement('button');b.className='btn btn-sm';b.textContent='🔊 اسمع النطق';b.onclick=function(){say(v[0],.8)};
+ d.appendChild(t);d.appendChild(b);$('#hpTeacherVocab').appendChild(d);
+});
+})();
+</script>
 </body>
 </html>
