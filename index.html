@@ -123,8 +123,13 @@ th{background:var(--surface2);font-weight:900}
 @media(prefers-color-scheme:dark){.level-big{color:var(--gold)}}
 footer{background:var(--navy);color:#cfe0f2;margin-top:70px;padding:44px 0 54px}
 footer b{color:#fff}
-.toast{position:fixed;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline:0;margin:auto;width:fit-content;max-width:92vw;background:var(--navy);color:#fff;border-radius:999px;padding:12px 24px;font-weight:900;box-shadow:0 14px 34px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(10px);z-index:99;text-align:center}
+.toast{position:fixed;bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline:0;margin:auto;width:fit-content;max-width:92vw;background:var(--navy);color:#fff;border-radius:999px;padding:12px 24px;font-weight:900;box-shadow:0 14px 34px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;transform:translateY(10px);z-index:99;text-align:center}
 .toast.show{opacity:1;transform:none}
+.speedctl{position:fixed;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-start:14px;z-index:98;display:flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 9px;box-shadow:0 14px 34px rgba(0,0,0,.35);font-weight:900;font-size:14px}
+.speedctl .lbl{padding-inline:4px;white-space:nowrap}
+.speedctl button{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.10);color:#fff;border-radius:999px;padding:6px 11px;font-weight:900;min-height:38px;direction:ltr}
+.speedctl button[aria-pressed="true"]{background:var(--gold);color:#231800;border-color:var(--gold)}
+@media(max-width:600px){.speedctl{inset-inline-start:10px;font-size:13px;padding:6px 7px}.speedctl button{padding:6px 9px}}
 .searchrow{display:grid;grid-template-columns:1fr auto;gap:12px;margin-bottom:20px}
 .hidden{display:none!important}
 #testCard,#skillBox,#examBox{scroll-margin-top:210px}
@@ -265,7 +270,7 @@ nav.links a{padding:7px 8px;font-size:14px}
 <section id="pron">
 <span class="kicker">النطق</span>
 <h2>انطق صح من أول مرة <span class="en">Pronunciation</span></h2>
-<p class="lead">اضغط على أي كلمة تسمعها، وكررها وراها. ركّز على الأصوات اللي بتتلخبط فيها كتير زي <b class="en">th</b> و <b class="en">p / b</b>.</p>
+<p class="lead">اضغط على أي كلمة تسمعها، وكررها وراها. الصوت سريع؟ بطّئه من زر «🐢 السرعة» تحت: 0.5× أو 0.75×. ركّز على الأصوات اللي بتتلخبط فيها كتير زي <b class="en">th</b> و <b class="en">p / b</b>.</p>
 <div class="grid g3" id="pronGrid"></div>
 </section>
 
@@ -326,6 +331,12 @@ nav.links a{padding:7px 8px;font-size:14px}
 <p style="margin-top:26px;font-size:14px">الفيديوهات من قنوات تعليمية مجانية (BBC Learning English، VOA Learning English، engVid، British Council) وحقوقها لأصحابها. باقي الدروس والأنشطة أصلية من إعداد المكتبة.</p>
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
+<div class="speedctl" role="group" aria-label="سرعة تشغيل الصوت والفيديو" title="اختر سرعة الصوت والفيديو">
+<span class="lbl">🐢 السرعة</span>
+<button type="button" data-speed="0.5" aria-pressed="false">0.5×</button>
+<button type="button" data-speed="0.75" aria-pressed="false">0.75×</button>
+<button type="button" data-speed="1" aria-pressed="true">1×</button>
+</div>
 <script>
 "use strict";
 var $=function(s,c){return (c||document).querySelector(s)};
@@ -336,7 +347,29 @@ function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("show");clea
 function addPoints(n,label){state.points+=n;$("#pointsBadge").textContent="النقاط: "+state.points;if(label)toast(label+" +"+n+" نقطة")}
 function markDone(id,btn,pts){if(state.done[id])return;state.done[id]=1;addPoints(pts||10,"أحسنت! خلصت النشاط");if(btn){btn.textContent="تم ✓";btn.closest(".card,.example")&&btn.closest(".card,.example").classList.add("done")}updateProgress()}
 function updateProgress(){var n=Object.keys(state.done).length;$("#progText").textContent=n+" نشاط منجز · "+state.points+" نقطة";$("#progBar").style.width=Math.min(100,n*8)+"%"}
-function speak(text,slow){try{var u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=slow?0.62:0.92;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast("الصوت مش متاح على الجهاز ده")}}
+var playbackSpeed=1;
+try{var _savedSpeed=parseFloat(localStorage.getItem("mt-library-speed"));if([0.5,0.75,1].indexOf(_savedSpeed)>-1)playbackSpeed=_savedSpeed}catch(e){}
+function applyPlaybackSpeed(){
+ $$("audio,video").forEach(function(m){try{m.defaultPlaybackRate=playbackSpeed;m.playbackRate=playbackSpeed}catch(e){}});
+ $$("iframe").forEach(function(f){
+  try{
+   f.contentWindow.postMessage(JSON.stringify({event:"listening",id:"mt-library"}),"*");
+   f.contentWindow.postMessage(JSON.stringify({event:"command",func:"setPlaybackRate",args:[playbackSpeed]}),"*");
+  }catch(e){}
+ });
+}
+function applyPlaybackSpeedSoon(){applyPlaybackSpeed();[600,1600,3200].forEach(function(ms){setTimeout(applyPlaybackSpeed,ms)})}
+function setPlaybackSpeed(rate,announce){
+ if([0.5,0.75,1].indexOf(rate)<0)rate=1;
+ playbackSpeed=rate;
+ try{localStorage.setItem("mt-library-speed",String(rate))}catch(e){}
+ $$("[data-speed]").forEach(function(b){b.setAttribute("aria-pressed",parseFloat(b.getAttribute("data-speed"))===rate?"true":"false")});
+ applyPlaybackSpeedSoon();
+ if(announce)toast("سرعة التشغيل: "+rate+"×");
+}
+$$("[data-speed]").forEach(function(b){b.addEventListener("click",function(){setPlaybackSpeed(parseFloat(b.getAttribute("data-speed")),true)})});
+setPlaybackSpeed(playbackSpeed,false);
+function speak(text,slow){try{var u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=slow?Math.max(0.3,playbackSpeed*0.7):playbackSpeed;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast("الصوت مش متاح على الجهاز ده")}}
 document.addEventListener("click",function(e){
  var b=e.target.closest("[data-say]");if(b){speak(b.getAttribute("data-say"),b.hasAttribute("data-slow"));return}
  var d=e.target.closest("[data-done]");if(d){markDone(d.getAttribute("data-done"),d,parseInt(d.getAttribute("data-pts")||"10",10));return}
@@ -675,7 +708,7 @@ function setVideoFilter(f){
   '<p class="mut">مفيش فيديوهات في الفلتر ده دلوقتي.</p>';
  $$("#videoGrid [data-video]").forEach(function(b){b.addEventListener("click",function(){
    var id=b.getAttribute("data-video");
-   b.outerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="فيديو تعليمي" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+   b.outerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&enablejsapi=1" title="فيديو تعليمي" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>';applyPlaybackSpeedSoon();
  })});
 }
 $("#videoChips").innerHTML=VFILTERS.map(function(f){return '<button class="chip" data-vf="'+f[0]+'">'+f[1]+'</button>'}).join("");
