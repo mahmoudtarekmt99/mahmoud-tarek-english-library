@@ -1,7 +1,7 @@
 {
-  "name": "مكتبة Mr. Mahmoud Tarek لتعلم الإنجليزية",
-  "short_name": "مكتبة محمود",
-  "description": "مسار مستويات A1 إلى C1 مقفول بالاختبارات، خطط ومهارات وقصص وألعاب أسئلة وتسجيل صوتي.",
+  "name": "From Zero to Hero — with Mr. Mahmoud Tarek",
+  "short_name": "From Zero to Hero",
+  "description": "From Zero to Hero — with Mr. Mahmoud Tarek: مسار مستويات A1 إلى C1 مقفول بالاختبارات، خطط ومهارات وقصص وألعاب أسئلة وتسجيل صوتي.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./index.html",
@@ -11,8 +11,23 @@
   "background_color": "#0d2b4c",
   "theme_color": "#0d2b4c",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
