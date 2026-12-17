@@ -167,7 +167,7 @@ nav.links a{padding:7px 8px;font-size:14px}
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="teacher-photo" role="img" aria-label="صورة مستر محمود طارق"></span><span>مكتبة محمود طارق<small class="en">Mr. Mahmoud Tarek English Library</small></span></a>
 <nav class="links" aria-label="أقسام المكتبة">
-<a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
+<a href="#test">اختبار المستوى</a><a href="#plans">الخطط</a><a href="#skills">المهارات</a><a href="#grammar">القواعد</a><a href="#vocab">المفردات</a><a href="#idioms">Idioms</a><a href="#challenge">تحدي 30 يوم</a><a href="#stories">القصص</a><a href="#games">الألعاب</a><a href="#certificate">الشهادة</a><a href="#videos">الفيديوهات</a><a href="#kids">الأطفال</a><a href="#exams">الامتحانات</a><a href="#profile">حسابي</a><a class="wa-nav" href="https://wa.me/966575112439" target="_blank" rel="noopener">واتساب 🇸🇦</a><a class="wa-nav" href="https://wa.me/201001457554" target="_blank" rel="noopener">واتساب 🇪🇬</a>
 </nav>
 <span class="points" id="pointsBadge">النقاط: 0</span>
 </div></header>
@@ -329,6 +329,64 @@ nav.links a{padding:7px 8px;font-size:14px}
 <div id="examBox" style="margin-top:18px"></div>
 </section>
 
+
+<!-- MT-IDEAS-SECTIONS -->
+<section id="word">
+<span class="kicker">كلمة اليوم الموسعة</span>
+<h2>كلمة اليوم واستخدمها <span class="en">Word of the Day</span></h2>
+<p class="lead">كلمة جديدة كل يوم بمعناها ومثالها. اسمعها عادي وبطيء، اكتب جملة من عندك فيها الكلمة، وسجّلها بصوتك.</p>
+<div class="card" id="wordCard"></div>
+</section>
+
+<section id="challenge">
+<span class="kicker">تحدي 30 يوم</span>
+<h2>30 يوم إنجليزي من غير ما توقف <span class="en">30-Day Challenge</span></h2>
+<p class="lead">كل يوم مهمة صوت صغيرة + نشاط سريع. علّم يومك لما تخلص، وحافظ على سلسلة أيامك المتتالية 🔥. تقدمك بيتحفظ على جهازك.</p>
+<div class="card" id="challengeCard"></div>
+</section>
+
+<section id="honor">
+<span class="kicker">لوحة الشرف</span>
+<h2>أبطال الأسبوع <span class="en">Honor Board</span></h2>
+<p class="lead">أعلى الطلاب نقاطًا على هذا الجهاز خلال الأسبوع الحالي. اكتب اسمك في «حسابي»، اجمع نقاط من الأنشطة، واسمك هيظهر هنا تلقائيًا.</p>
+<div class="card" id="honorCard"></div>
+</section>
+
+<section id="conversation">
+<span class="kicker">محادثة صوتية</span>
+<h2>اتكلم ورد بصوتك <span class="en">Voice Conversation</span></h2>
+<p class="lead">اسمع السؤال، سجّل إجابتك بصوتك، وبعدين شوف إجابة نموذجية تساعدك تطوّر ردك. اختار موضوع وابدأ المحادثة.</p>
+<div class="chips" id="convChips" role="tablist" aria-label="موضوع المحادثة"></div>
+<div class="card" id="convCard"></div>
+</section>
+
+<section id="stories">
+<span class="kicker">قصص قصيرة</span>
+<h2>اقرأ قصة على قد مستواك <span class="en">Short Stories</span></h2>
+<p class="lead">قصة قصيرة لكل مستوى من A1 إلى C1، مع كلمات مهمة، استماع، أسئلة فهم بتصحيح فوري، وتسجيل قراءتك بصوتك.</p>
+<div class="chips" id="storyChips" role="tablist" aria-label="مستوى القصة"></div>
+<div class="card" id="storyCard"></div>
+</section>
+
+<section id="games">
+<span class="kicker">ألعاب إنجليزية</span>
+<h2>العب واتعلم <span class="en">English Games</span></h2>
+<p class="lead">ثلاث ألعاب سريعة: طابق الكلمة بمعناها، رتّب الجملة، واسمع واختر الإجابة الصح. كل لعبة بنقاط وتصحيح فوري.</p>
+<div class="chips" id="gameChips" role="tablist" aria-label="اختيار اللعبة">
+<button type="button" class="chip on" data-game="match">🧩 مطابقة الكلمات</button>
+<button type="button" class="chip" data-game="order">🔤 ترتيب الجملة</button>
+<button type="button" class="chip" data-game="listen">🎧 اسمع واختر</button>
+</div>
+<div class="card" id="gameCard"></div>
+</section>
+
+<section id="certificate">
+<span class="kicker">شهادة المستوى</span>
+<h2>شهادتك باسمك <span class="en">Level Certificate</span></h2>
+<p class="lead">بعد اختبار تحديد المستوى، اعمل شهادة باسمك ومستواك ودرجتك، واطبعها أو احفظها PDF من زر الطباعة.</p>
+<div class="card" id="certCard"></div>
+</section>
+
 <!-- RESOURCES -->
 <section id="resources">
 <span class="kicker">ابحث في المكتبة</span>
@@ -350,7 +408,7 @@ nav.links a{padding:7px 8px;font-size:14px}
 <footer><div class="wrap">
 <div class="grid g3">
 <div><div class="footer-teacher"><span class="teacher-photo" role="img" aria-label="صورة مستر محمود طارق"></span><b class="en" style="font-size:20px">Mr. Mahmoud Tarek</b></div><p>مكتبة تعلم الإنجليزية — خطة واضحة لكل مستوى، وتدريب يومي على المهارات الأربع لحد ما تتكلم بثقة.</p><p class="footer-wa">واتساب السعودية 🇸🇦 <a href="https://wa.me/966575112439" target="_blank" rel="noopener"><span class="en">0575112439</span></a><br>واتساب مصر 🇪🇬 <a href="https://wa.me/201001457554" target="_blank" rel="noopener"><span class="en">01001457554</span></a></p></div>
-<div><b>أقسام المكتبة</b><p><a href="#test" style="color:#cfe0f2">اختبار المستوى</a> · <a href="#plans" style="color:#cfe0f2">الخطط</a> · <a href="#skills" style="color:#cfe0f2">المهارات</a> · <a href="#idioms" style="color:#cfe0f2">Idioms</a> · <a href="#videos" style="color:#cfe0f2">الفيديوهات</a> · <a href="#kids" style="color:#cfe0f2">الأطفال</a></p></div>
+<div><b>أقسام المكتبة</b><p><a href="#test" style="color:#cfe0f2">اختبار المستوى</a> · <a href="#plans" style="color:#cfe0f2">الخطط</a> · <a href="#skills" style="color:#cfe0f2">المهارات</a> · <a href="#idioms" style="color:#cfe0f2">Idioms</a> · <a href="#challenge" style="color:#cfe0f2">تحدي 30 يوم</a> · <a href="#conversation" style="color:#cfe0f2">المحادثة</a> · <a href="#stories" style="color:#cfe0f2">القصص</a> · <a href="#games" style="color:#cfe0f2">الألعاب</a> · <a href="#certificate" style="color:#cfe0f2">الشهادة</a> · <a href="#videos" style="color:#cfe0f2">الفيديوهات</a> · <a href="#kids" style="color:#cfe0f2">الأطفال</a></p></div>
 <div><b>روابط الطلاب</b><p><a href="https://mahmoudtarekmt99.github.io/1000-words-and-sentences/" target="_blank" rel="noopener" style="color:#f2b93c;font-weight:800">موقع 1000 كلمة وجملة</a><br>خلصت نشاط؟ ابعت تقريرك واتساب من قسم <a href="#profile" style="color:#cfe0f2">حسابي</a>.</p></div>
 </div>
 <p style="margin-top:26px;font-size:14px">الفيديوهات من قنوات تعليمية مجانية (BBC Learning English، VOA Learning English، engVid، British Council) وحقوقها لأصحابها. باقي الدروس والأنشطة أصلية من إعداد المكتبة.</p>
@@ -1336,6 +1394,594 @@ addPractice($("#test"),"test","اختبار المستوى","سجّل صوتك: 
 })();
 </script>
 <!-- MT-PRACTICE-END -->
+
+
+<!-- MT-IDEAS-START -->
+<style>
+.idea-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.idea-panel{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:18px}
+.idea-big{font-size:clamp(38px,7vw,58px);font-weight:900;line-height:1.25}
+.idea-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.idea-actions .btn{flex:1 1 auto}
+.idea-status{font-weight:900;background:var(--gold-soft);border-radius:12px;padding:10px 14px;margin-top:14px;text-align:center}
+.challenge-days{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin:18px 0}
+.challenge-day{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;min-height:48px;font-weight:900;padding:6px 2px}
+.challenge-day.today{border-color:var(--gold);background:var(--gold-soft)}
+.challenge-day.done{background:var(--green);border-color:var(--green);color:#fff}
+.challenge-day small{display:block;font-size:11px;line-height:1.2}
+.honor-row{display:flex;align-items:center;gap:14px;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.honor-row.me{border:3px solid var(--gold);background:var(--gold-soft)}
+.honor-rank{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;flex:none}
+.honor-row:first-child .honor-rank{background:var(--gold);color:#231800}
+.story-text{direction:ltr;text-align:left;background:var(--surface2);border-radius:16px;padding:20px;font-size:19px;line-height:1.9}
+.story-text p{color:var(--ink)}
+.game-board{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.game-tile{width:100%;border:2px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:14px;padding:14px;font-weight:900;min-height:56px;margin:0 0 10px}
+.game-tile.sel{border-color:var(--teal);background:var(--teal-soft)}
+.game-tile.right{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.game-tile.wrong{border-color:var(--red);background:#fde8e8;color:#8c1d1d}
+.word-bank,.sentence-line{display:flex;gap:8px;flex-wrap:wrap;direction:ltr}
+.word-chip{border:2px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:900;min-height:44px}
+.word-chip.used{opacity:.35}
+.sentence-line{min-height:58px;border:2px dashed var(--teal);border-radius:16px;padding:10px;align-items:center;background:var(--surface)}
+.cert-preview{border:6px double var(--gold);background:#fffdf4;color:#10263f;border-radius:18px;padding:34px 24px;text-align:center;box-shadow:var(--shadow)}
+.cert-preview .cert-level{font-size:58px;font-weight:900;color:#0d2b4c;line-height:1.1}
+.cert-preview .cert-name{font-size:clamp(28px,5vw,42px);font-weight:900;color:#0e7c86;border-bottom:2px solid #e9a820;display:inline-block;padding:0 24px 4px}
+.idea-rec audio{width:100%;margin-top:10px}
+@media(max-width:800px){.idea-grid{grid-template-columns:1fr}.challenge-days{grid-template-columns:repeat(5,1fr)}.game-board{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.game-board{grid-template-columns:1fr}.challenge-days{grid-template-columns:repeat(5,1fr)}}
+</style>
+<script>
+/* ---------- all ideas: word, challenge, honor, conversation, stories, games, certificate ---------- */
+(function(){
+"use strict";
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function todayKey(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function dateFromKey(k){var a=k.split("-");return new Date(+a[0],+a[1]-1,+a[2])}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function awardOnce(key,pts,label){if(state.done[key])return false;state.done[key]=1;addPoints(pts,label);updateProgress();syncHonor();return true}
+
+/* reusable compact recorder */
+var activeIdeaRec=null;
+function recorderBox(id,prompt){
+ return '<div class="idea-panel idea-rec" data-idea-rec="'+id+'"><h3>🎤 سجّل صوتك</h3>'+
+ '<div class="example"><b>'+esc(prompt)+'</b></div>'+
+ '<p class="mut">اضغط التسجيل، ولما المتصفح يطلب الميكروفون اضغط <b>سماح / Allow</b>.</p>'+
+ '<div class="idea-status" data-ir-status aria-live="polite">جاهز للتسجيل</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal btn-sm" data-ir-start>● ابدأ التسجيل</button>'+
+ '<button type="button" class="btn btn-ghost btn-sm" data-ir-stop disabled>■ وقّف</button></div>'+
+ '<audio controls data-ir-audio style="display:none"></audio>'+
+ '<div class="idea-actions"><a class="btn btn-gold btn-sm" data-ir-download style="display:none" download>⬇ نزّل التسجيل</a>'+
+ '<button type="button" class="btn btn-navy btn-sm" data-ir-share style="display:none">↗ شارك التسجيل</button></div></div>';
+}
+function initIdeaRecorder(box){
+ if(!box||box._irInit)return;box._irInit=1;
+ var id=box.getAttribute("data-idea-rec"),start=$("[data-ir-start]",box),stop=$("[data-ir-stop]",box),
+ status=$("[data-ir-status]",box),audio=$("[data-ir-audio]",box),dl=$("[data-ir-download]",box),share=$("[data-ir-share]",box);
+ var rec=null,chunks=[],stream=null,timer=null,started=0,secs=0,file=null,url="";
+ function setStatus(t){status.innerHTML=t}
+ function cleanup(){if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null}clearInterval(timer)}
+ function finish(){
+  cleanup();start.disabled=false;stop.disabled=true;if(activeIdeaRec===box)activeIdeaRec=null;
+  if(!chunks.length){setStatus("ما اتسجلش صوت — قرّب من الميكروفون وجرّب تاني.");return}
+  var type=(rec&&rec.mimeType)||chunks[0].type||"audio/webm",blob=new Blob(chunks,{type:type});
+  if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(blob);
+  var ext=type.indexOf("mp4")>-1?"m4a":type.indexOf("ogg")>-1?"ogg":"webm";
+  var fname="recording-"+id+"."+ext;
+  audio.src=url;audio.style.display="block";try{audio.playbackRate=playbackSpeed}catch(e){}
+  dl.href=url;dl.setAttribute("download",fname);dl.style.display="inline-flex";share.style.display="inline-flex";
+  try{file=new File([blob],fname,{type:type})}catch(e){file=blob;file.name=fname}
+  setStatus("✅ خلص التسجيل — اسمع نفسك وقارن، وبعدين نزّله أو شاركه.");
+  awardOnce("idea-record-"+id,5,"سجلت صوتك");
+ }
+ start.addEventListener("click",function(){
+  if(activeIdeaRec&&activeIdeaRec!==box){toast("في تسجيل شغال — وقّفه الأول");return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||typeof MediaRecorder==="undefined"){
+   setStatus("⚠️ التسجيل مش مدعوم هنا. افتح الرابط في Chrome أو Safari محدّث.");return}
+  setStatus("🎤 مستني سماح الميكروفون… اضغط «سماح / Allow»");
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+   stream=s;chunks=[];secs=0;started=Date.now();
+   try{rec=new MediaRecorder(s)}catch(e){cleanup();setStatus("⚠️ التسجيل مش مدعوم على المتصفح ده.");return}
+   rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+   rec.onstop=finish;rec.start(250);activeIdeaRec=box;
+   start.disabled=true;stop.disabled=false;audio.style.display="none";dl.style.display="none";share.style.display="none";
+   setStatus('<span class="rec-dot"></span>بيسجل دلوقتي… 0:00');
+   timer=setInterval(function(){secs=Math.floor((Date.now()-started)/1000);
+    setStatus('<span class="rec-dot"></span>بيسجل دلوقتي… '+Math.floor(secs/60)+":"+String(secs%60).padStart(2,"0"));
+    if(secs>=120&&rec&&rec.state!=="inactive")rec.stop();},500);
+  }).catch(function(err){
+   setStatus(err&&err.name==="NotFoundError"?"⚠️ مفيش ميكروفون على الجهاز ده.":
+    "⚠️ الميكروفون مرفوض. اضغط 🔒 جنب الرابط ← الميكروفون ← سماح / Allow، وبعدين حدّث الصفحة.");
+  });
+ });
+ stop.addEventListener("click",function(){if(rec&&rec.state!=="inactive")rec.stop()});
+ share.addEventListener("click",function(){
+  if(!file)return;var text="تسجيلي — "+(state.name||"طالب")+" — مكتبة Mr. Mahmoud Tarek";
+  if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({title:"تسجيلي الصوتي",text:text,files:[file]}).catch(function(){});
+  else toast("المشاركة بالملف مش متاحة هنا — نزّل التسجيل وابعهته واتساب");
+ });
+}
+function mountRecorders(root){$$("[data-idea-rec]",root||document).forEach(initIdeaRecorder)}
+
+/* ---------- word of the day ---------- */
+var WORDS=[
+["brave","شجاع","Be brave and speak English every day.","كن شجاعًا وتكلم إنجليزية كل يوم."],
+["journey","رحلة","Learning English is a beautiful journey.","تعلم الإنجليزية رحلة جميلة."],
+["improve","يُحسّن","You improve when you practice a little every day.","تتحسن عندما تتدرب قليلًا كل يوم."],
+["confident","واثق","Speak slowly and you will sound confident.","تكلم ببطء وستبدو واثقًا."],
+["habit","عادة","Reading is a powerful habit.","القراءة عادة قوية."],
+["challenge","تحدي","Every challenge makes you stronger.","كل تحدٍ يجعلك أقوى."],
+["dream","حلم","Follow your dream step by step.","اتبع حلمك خطوة بخطوة."],
+["patient","صبور","Be patient with yourself while learning.","كن صبورًا مع نفسك أثناء التعلم."],
+["curious","فضولي","Curious students ask good questions.","الطلاب الفضوليون يسألون أسئلة جيدة."],
+["success","نجاح","Small steps lead to success.","الخطوات الصغيرة تؤدي إلى النجاح."],
+["future","مستقبل","Your future starts with today's effort.","مستقبلك يبدأ بمجهود اليوم."],
+["healthy","صحي","Healthy food gives you energy.","الطعام الصحي يمنحك الطاقة."],
+["travel","يسافر","I want to travel and meet new people.","أريد أن أسافر وأقابل أشخاصًا جددًا."],
+["kind","طيب / لطيف","Kind words can change someone's day.","الكلمات الطيبة قد تغيّر يوم شخص ما."],
+["focus","يركّز","Focus on one goal at a time.","ركّز على هدف واحد في كل مرة."],
+["achieve","يحقق","You can achieve great things with practice.","يمكنك تحقيق أشياء عظيمة بالتدريب."],
+["discover","يكتشف","Read every day and discover new words.","اقرأ كل يوم واكتشف كلمات جديدة."],
+["respect","احترام","Respect helps people learn together.","الاحترام يساعد الناس على التعلم معًا."],
+["creative","مبدع","Creative students find new ways to learn.","الطلاب المبدعون يجدون طرقًا جديدة للتعلم."],
+["adventure","مغامرة","Every book is a new adventure.","كل كتاب مغامرة جديدة."],
+["remember","يتذكر","Repeat a word to remember it.","كرر الكلمة لتتذكرها."],
+["believe","يؤمن / يصدق","Believe in yourself and keep going.","آمن بنفسك واستمر."],
+["practice","تدريب / يتدرب","Practice makes progress, not perfection.","التدريب يصنع التقدم، لا الكمال."],
+["opportunity","فرصة","Every lesson is an opportunity to grow.","كل درس فرصة للنمو."],
+["knowledge","معرفة","Knowledge grows when you share it.","المعرفة تكبر عندما تشاركها."],
+["friendship","صداقة","Friendship makes learning more fun.","الصداقة تجعل التعلم أكثر متعة."],
+["energy","طاقة","Use your energy to learn something new.","استخدم طاقتك لتعلم شيء جديد."],
+["curiosity","فضول","Curiosity is the beginning of learning.","الفضول بداية التعلم."],
+["progress","تقدم","Celebrate your progress, even if it is small.","احتفل بتقدمك حتى لو كان صغيرًا."],
+["wisdom","حكمة","Wisdom comes from experience and reflection.","الحكمة تأتي من الخبرة والتفكير."]];
+(function(){
+ var now=new Date(),start=new Date(now.getFullYear(),0,0),day=Math.floor((now-start)/864e5),w=WORDS[day%WORDS.length];
+ $("#wordCard").innerHTML='<div class="idea-grid"><div>'+
+ '<span class="tag gold">كلمة النهاردة · '+todayKey()+'</span>'+
+ '<div class="idea-big en">'+w[0]+'</div><p style="font-size:20px"><b>'+w[1]+'</b></p>'+
+ '<div class="example"><span class="en">'+esc(w[2])+'</span><br>'+esc(w[3])+'</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal" data-say="'+esc(w[0]+". "+w[2])+'">🔊 اسمع وكرر</button>'+
+ '<button type="button" class="btn btn-ghost" data-say="'+esc(w[0]+". "+w[2])+'" data-slow>🐢 اسمع بطيء</button></div>'+
+ '<label for="wordSentence" style="margin-top:16px">تحدي استخدام الكلمة: اكتب جملة من عندك فيها <span class="en">'+w[0]+'</span></label>'+
+ '<input type="text" id="wordSentence" dir="ltr" placeholder="Write your sentence here…">'+
+ '<div class="idea-actions"><button type="button" class="btn btn-gold" id="checkWordSentence">افحص جملتي</button></div>'+
+ '<div class="idea-status" id="wordStatus">اكتب جملة فيها الكلمة عشان تكسب نقاط.</div></div>'+
+ recorderBox("word-of-day","قول الكلمة وجملتها، وبعدين قول جملتك من عندك: "+w[0])+'</div>';
+ mountRecorders($("#wordCard"));
+ $("#checkWordSentence").addEventListener("click",function(){
+  var v=$("#wordSentence").value.trim(),ok=new RegExp("\\b"+w[0]+"\\b","i").test(v)&&v.split(/\s+/).length>=4;
+  $("#wordStatus").innerHTML=ok?"✅ ممتاز! استخدمت كلمة اليوم في جملة كاملة.":"حاول تاني: اكتب جملة كاملة فيها كلمة <b class='en'>"+w[0]+"</b>.";
+  if(ok)awardOnce("word-sentence-"+todayKey(),10,"استخدمت كلمة اليوم");
+ });
+})();
+
+/* ---------- 30-day challenge + streak ---------- */
+var CHALLENGE_TASKS=[
+"عرّف نفسك بصوت عالٍ لمدة دقيقة.","اوصف يومك من الصبح لحد دلوقتي.","اتكلم عن عيلتك أو صحابك.","اوصف أوضتك أو فصلك.","قول 10 كلمات جديدة وجملة لكل كلمة.",
+"احكِ عن امبارح بالماضي.","قول خططك لبكرة.","اوصف أكلك المفضل وطريقة عمله.","اتكلم عن هوايتك وليه بتحبها.","اسمع فيديو قصير وكرر 5 جمل منه.",
+"قارن بين مدينتين أو حاجتين.","احكِ قصة قصيرة حصلت معاك.","قول رأيك في التعلم أونلاين.","اوصف صورة من عندك دقيقتين.","راجع أخطاء الأسبوع وصححها بصوت عالٍ.",
+"اتكلم عن مدرستك وموادك المفضلة.","تخيل إنك مسافر واطلب تذكرة وفندق.","اوصف فيلم أو كتاب بتحبه.","قول 5 تعبيرات Idioms بأمثلة.","اتكلم عن صحتك وعاداتك اليومية.",
+"احكِ عن حلمك في المستقبل.","اعمل مقابلة مع نفسك: 5 أسئلة وإجابات.","اوصف شخص بتحترمه وليه.","اتكلم عن التكنولوجيا في حياتك.","راجع كلمات الـ1000 كلمة وسجل 10 منها.",
+"قول مميزات وعيوب السوشيال ميديا.","احكِ عن رحلة نفسك تعملها.","علّم حد قاعدة إنجليزية بصوتك.","اعمل عرض دقيقتين عن موضوع تختاره.","سجّل تقييمك النهائي: عرّف نفسك، ليه بتتعلم، واحكِ عن آخر درس."];
+var challenge=lsGet("mt-library-challenge-v1",{start:"",done:{},dates:[]});
+function saveChallenge(){lsSet("mt-library-challenge-v1",challenge)}
+function challengeDay(){if(!challenge.start)return 1;var diff=Math.floor((dateFromKey(todayKey())-dateFromKey(challenge.start))/864e5);return Math.min(30,Math.max(1,diff+1))}
+function streakCount(){
+ var set={};(challenge.dates||[]).forEach(function(d){set[d]=1});
+ var d=new Date();if(!set[todayKey(d)])d.setDate(d.getDate()-1);
+ var n=0;while(set[todayKey(d)]){n++;d.setDate(d.getDate()-1)}return n;
+}
+function renderChallenge(){
+ var day=challengeDay(),doneCount=Object.keys(challenge.done||{}).length,streak=streakCount();
+ var cells="";
+ for(var i=1;i<=30;i++){
+  cells+='<button type="button" class="challenge-day'+(challenge.done[i]?" done":"")+(i===day?" today":"")+'" data-ch-day="'+i+'" title="'+esc(CHALLENGE_TASKS[i-1])+'">'+(challenge.done[i]?"✓":i)+'<small>يوم '+i+'</small></button>';
+ }
+ $("#challengeCard").innerHTML=
+ '<div class="idea-grid"><div>'+
+ '<span class="tag gold">اليوم '+day+' من 30</span> <span class="tag green">🔥 سلسلة الأيام: '+streak+'</span> <span class="tag teal">خلصت '+doneCount+' / 30</span>'+
+ '<h3 style="font-size:26px;margin-top:12px">مهمة النهاردة</h3><p style="font-size:19px">'+esc(CHALLENGE_TASKS[day-1])+'</p>'+
+ '<p class="mut">اعمل المهمة صوتيًا، وبعدين حل أي أسئلة سريعة في المكتبة أو لعبة من قسم الألعاب، وعلّم اليوم منجز.</p>'+
+ '<div class="bar"><i style="width:'+(doneCount/30*100)+'%"></i></div>'+
+ '<div class="idea-actions">'+
+ (challenge.start?'':'<button type="button" class="btn btn-gold" id="startChallenge">ابدأ تحدي الـ30 يوم</button>')+
+ '<button type="button" class="btn btn-teal" id="doneChallenge" '+(challenge.done[day]?"disabled":"")+'>'+(challenge.done[day]?"✓ خلصت مهمة النهاردة":"خلصت مهمة النهاردة")+'</button>'+
+ '<a class="btn btn-ghost" href="#games">العب لعبة سريعة</a>'+
+ (challenge.start?'<button type="button" class="btn btn-ghost" id="resetChallenge">ابدأ من جديد</button>':'')+
+ '</div><div class="idea-status" id="challengeStatus">'+
+ (!challenge.start?"اضغط ابدأ، وكل يوم هتلاقي مهمة جديدة هنا.":doneCount>=30?"🏆 مبروك! خلصت تحدي الـ30 يوم كامل.":"كمّل يا بطل — يوم واحد كل يوم يبني طلاقة حقيقية.")+
+ '</div></div>'+
+ recorderBox("challenge-day-"+day,"مهمة اليوم "+day+": "+CHALLENGE_TASKS[day-1])+'</div>'+
+ '<div class="challenge-days" aria-label="أيام التحدي">'+cells+'</div>'+
+ '<p class="mut">اضغط أي يوم عشان تشوف مهمته. الأيام الخضراء خلصتها، واليوم الأصفر هو النهاردة.</p>';
+ mountRecorders($("#challengeCard"));
+ var startBtn=$("#startChallenge");if(startBtn)startBtn.addEventListener("click",function(){
+  challenge={start:todayKey(),done:{},dates:[]};saveChallenge();renderChallenge();toast("بدأ تحدي الـ30 يوم — بالتوفيق يا بطل");
+ });
+ $("#doneChallenge").addEventListener("click",function(){
+  if(!challenge.start)challenge.start=todayKey();
+  if(challenge.done[day])return;
+  challenge.done[day]=todayKey();
+  if(challenge.dates.indexOf(todayKey())<0)challenge.dates.push(todayKey());
+  saveChallenge();awardOnce("challenge-"+challenge.start+"-"+day,15,"خلصت يوم التحدي");
+  renderChallenge();
+ });
+ var reset=$("#resetChallenge");if(reset)reset.addEventListener("click",function(){
+  if(confirm("تبدأ تحدي الـ30 يوم من جديد؟ تقدم التحدي الحالي هيتمسح من الجهاز.")){
+   challenge={start:todayKey(),done:{},dates:[]};saveChallenge();renderChallenge();
+  }
+ });
+ $$("[data-ch-day]",$("#challengeCard")).forEach(function(b){b.addEventListener("click",function(){
+  var i=+b.getAttribute("data-ch-day");
+  $("#challengeStatus").innerHTML="<b>مهمة يوم "+i+":</b> "+esc(CHALLENGE_TASKS[i-1])+(challenge.done[i]?" — ✓ خلصتها":"");
+ })});
+}
+renderChallenge();
+
+/* ---------- honor board (local, weekly) ---------- */
+function weekKey(){var d=new Date(),day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);return todayKey(d)}
+function honorEntries(){
+ var all=lsGet("mt-library-honor-v1",{week:weekKey(),entries:[]});
+ if(all.week!==weekKey())all={week:weekKey(),entries:[]};
+ return all;
+}
+function syncHonor(){
+ if(!state.name)return;
+ var all=honorEntries(),key=(state.name+"|"+(state.cls||"")).toLowerCase(),found=null;
+ all.entries.forEach(function(e){if(e.key===key)found=e});
+ var entry={key:key,name:state.name,cls:state.cls||"",points:Math.max(found?found.points:0,state.points),
+  streak:streakCount(),level:state.level||"",updated:todayKey()};
+ if(found)Object.assign(found,entry);else all.entries.push(entry);
+ all.entries.sort(function(a,b){return b.points-a.points||b.streak-a.streak});
+ all.entries=all.entries.slice(0,30);
+ var before=localStorage.getItem("mt-library-honor-v1"),after=JSON.stringify(all);
+ lsSet("mt-library-honor-v1",all);if(before!==after)renderHonor();
+}
+function renderHonor(){
+ var all=honorEntries(),list=all.entries.slice(0,10);
+ var medals=["🥇","🥈","🥉"];
+ var rows=list.length?list.map(function(e,i){
+  var me=state.name&&e.key===(state.name+"|"+(state.cls||"")).toLowerCase();
+  var meta="";
+  if(e.cls)meta+="الفصل: "+esc(e.cls)+" · ";
+  if(e.level)meta+="المستوى: "+esc(e.level)+" · ";
+  meta+="🔥 سلسلة "+(e.streak||0)+" يوم";
+  return '<div class="honor-row'+(me?" me":"")+'"><div class="honor-rank">'+(medals[i]||(i+1))+'</div>'+
+  '<div style="flex:1"><b style="font-size:19px">'+esc(e.name)+'</b>'+(me?' <span class="tag gold">ده أنت</span>':'')+
+  '<div class="mut">'+meta+'</div></div>'+
+  '<b style="font-size:22px">'+e.points+' نقطة</b></div>';
+ }).join(""):'<p class="mut" style="text-align:center;padding:18px">لسه مفيش أسماء في لوحة الشرف. اكتب اسمك في «حسابي» واجمع أول نقاطك.</p>';
+ $("#honorCard").innerHTML=rows+
+ '<div class="idea-actions"><button type="button" class="btn btn-gold" id="saveHonor">حدّث اسمي ونقاطي في لوحة الشرف</button>'+
+ '<a class="btn btn-ghost" href="#profile">اكتب اسمي في حسابي</a></div>'+
+ '<p class="mut" style="margin-top:10px">لوحة الشرف دي محلية على الجهاز ده وبتتجدد كل أسبوع، فهي مناسبة للمتابعة الشخصية أو جهاز الفصل.</p>';
+ $("#saveHonor").addEventListener("click",function(){
+  if(!state.name){toast("اكتب اسمك في حسابي الأول يا بطل");document.getElementById("profile").scrollIntoView({behavior:"smooth"});return}
+  syncHonor();toast("اسمك اتحدث في لوحة الشرف");
+ });
+}
+renderHonor();
+var _saveProfileBtn=$("#saveProfile");
+if(_saveProfileBtn)_saveProfileBtn.addEventListener("click",function(){setTimeout(function(){syncHonor();renderCertificate()},50)});
+setInterval(function(){if(state.name)syncHonor()},15000);
+
+/* ---------- voice conversation ---------- */
+var CONVERSATIONS={
+"عن نفسك":{en:"About Me",qs:[
+["What is your name, and where are you from?","My name is Ahmed. I am from Egypt, and I live in Riyadh."],
+["What do you do every day?","I go to school in the morning, study English, and play with my friends."],
+["What is your favorite subject? Why?","My favorite subject is English because I love speaking with people."],
+["What are your hobbies?","I like football, reading stories, and listening to English songs."],
+["What do you want to be in the future?","I want to be a teacher because I like helping students."],
+["How do you practice English?","I listen, repeat, record my voice, and learn new words every day."]]},
+"في المدرسة":{en:"At School",qs:[
+["What time does your school start?","My school starts at seven thirty in the morning."],
+["Which lesson do you enjoy most?","I enjoy English most because our activities are fun."],
+["Who is your favorite teacher? Why?","My favorite teacher is Mr. Mahmoud because he explains clearly."],
+["What do you do during break time?","During break time, I eat, talk with my friends, and relax."],
+["What homework do you have today?","Today I have English homework and some maths questions."],
+["How can students improve at school?","Students can improve by listening, asking questions, and doing homework."]]},
+"السفر والتسوق":{en:"Travel & Shopping",qs:[
+["Where would you like to travel?","I would like to travel to London to practice English."],
+["Can I help you? What are you looking for?","Yes, please. I am looking for a blue T-shirt."],
+["How much is this bag?","It is fifty riyals, but there is a discount today."],
+["Excuse me, where is the airport gate?","Go straight, turn left, and gate five is on your right."],
+["Would you like tea or coffee?","I would like a cup of tea, please."],
+["How was your trip?","My trip was wonderful. I visited new places and met kind people."]]},
+"رأيك وخططك":{en:"Opinions & Plans",qs:[
+["Do you prefer learning online or in class? Why?","I prefer learning in class because I can ask my teacher questions."],
+["What are your plans for next weekend?","I am going to visit my family and practice English."],
+["Is technology good for students?","Yes, technology is useful if students use it wisely."],
+["What will you do after you finish school?","I will go to university and study something I love."],
+["How can we protect our planet?","We can recycle, save water, and plant more trees."],
+["What is the best way to learn English?","The best way is to practice a little every day and speak confidently."]]}
+};
+var convTopic="عن نفسك",convIndex=0,convDone={};
+function renderConvChips(){
+ $("#convChips").innerHTML=Object.keys(CONVERSATIONS).map(function(k){
+  return '<button type="button" class="chip'+(k===convTopic?" on":"")+'" data-conv-topic="'+esc(k)+'">'+esc(k)+' · <span class="en">'+CONVERSATIONS[k].en+'</span></button>';
+ }).join("");
+ $$("[data-conv-topic]").forEach(function(b){b.addEventListener("click",function(){
+  convTopic=b.getAttribute("data-conv-topic");convIndex=0;renderConvChips();renderConversation();
+ })});
+}
+function renderConversation(){
+ var c=CONVERSATIONS[convTopic],q=c.qs[convIndex];
+ $("#convCard").innerHTML='<div class="idea-grid"><div>'+
+ '<span class="tag teal">سؤال '+(convIndex+1)+' من '+c.qs.length+'</span>'+
+ '<div class="bar" style="margin:14px 0"><i style="width:'+((convIndex)/c.qs.length*100)+'%"></i></div>'+
+ '<h3 class="en" style="font-size:28px;text-align:left">'+esc(q[0])+'</h3>'+
+ '<p class="mut">اسمع السؤال، فكّر ثواني، وبعدين سجّل إجابتك من غير ما تقرأ.</p>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal" data-say="'+esc(q[0])+'">🔊 اسمع السؤال</button>'+
+ '<button type="button" class="btn btn-ghost" data-say="'+esc(q[0])+'" data-slow>🐢 اسمع بطيء</button>'+
+ '<button type="button" class="btn btn-gold" id="showModel">شوف إجابة نموذجية</button></div>'+
+ '<div id="modelAnswer" class="example hidden"><b>إجابة نموذجية:</b><br><span class="en">'+esc(q[1])+'</span>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal btn-sm" data-say="'+esc(q[1])+'">🔊 اسمع الإجابة وكررها</button></div></div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-ghost" id="prevConv" '+(convIndex===0?"disabled":"")+'>السؤال اللي قبله</button>'+
+ '<button type="button" class="btn btn-navy" id="nextConv">'+(convIndex===c.qs.length-1?"خلصت المحادثة ✓":"السؤال اللي بعده")+'</button></div>'+
+ '<div class="idea-status" id="convStatus">سجّل إجابتك صوتيًا عشان تكسب نقاط المحادثة.</div></div>'+
+ recorderBox("conversation-"+convTopic+"-"+convIndex,"جاوب بصوتك على السؤال: "+q[0])+'</div>';
+ mountRecorders($("#convCard"));
+ $("#showModel").addEventListener("click",function(){$("#modelAnswer").classList.remove("hidden")});
+ $("#prevConv").addEventListener("click",function(){if(convIndex>0){convIndex--;renderConversation()}});
+ $("#nextConv").addEventListener("click",function(){
+  convDone[convTopic+"-"+convIndex]=1;
+  if(convIndex<c.qs.length-1){convIndex++;renderConversation()}
+  else{
+   awardOnce("conversation-"+convTopic,20,"خلصت محادثة "+convTopic);
+   $("#convStatus").innerHTML="🏆 ممتاز! خلصت محادثة «"+esc(convTopic)+"». جرّب موضوع تاني أو عيدها بصوت أسرع وأوضح.";
+  }
+ });
+}
+renderConvChips();renderConversation();
+
+/* ---------- short stories by level ---------- */
+var STORIES={
+A1:{title:"Omar and the Red Ball",ar:"عمر والكرة الحمراء",
+ text:["Omar has a red ball. He plays with his friend Ali in the park every Friday.","One day, the ball goes under a tree. Omar looks for it. Ali helps him.","They find the ball near a small cat. Omar smiles and says, “Thank you, Ali!”"],
+ vocab:[["ball","كرة"],["park","حديقة"],["under","تحت"],["find","يجد"]],
+ quiz:[["What color is Omar's ball?",["Blue","Red","Green","Yellow"],1,"الكرة حمراء."],
+ ["Where do Omar and Ali play?",["At school","In the park","At home","In a shop"],1,"في الحديقة."],
+ ["Who helps Omar?",["His teacher","Ali","His mother","A cat"],1,"علي ساعده."],
+ ["Where do they find the ball?",["Near a cat","In a bag","On a bus","In the sea"],0,"جنب قطة صغيرة."]]},
+A2:{title:"Sara's Lost Key",ar:"مفتاح سارة الضائع",
+ text:["Sara was going to the library when she discovered that her key was missing. She looked in her bag, but it was not there.","She remembered drinking tea in the garden. She walked back quickly and found the key under her chair.","Sara laughed with relief. From that day, she always put her key in the same pocket."],
+ vocab:[["missing","مفقود"],["remember","يتذكر"],["relief","ارتياح"],["pocket","جيب"]],
+ quiz:[["Where was Sara going?",["To the market","To the library","To school","To the park"],1,"كانت رايحة المكتبة."],
+ ["What was missing?",["Her book","Her bag","Her key","Her phone"],2,"المفتاح."],
+ ["Where did she find it?",["Under her chair","In her bag","On the bus","At home"],0,"تحت الكرسي."],
+ ["What did Sara learn?",["To run fast","To keep her key in one pocket","To drink tea","To buy a bag"],1,"تحط المفتاح في نفس الجيب."]]},
+B1:{title:"The Little Library",ar:"المكتبة الصغيرة",
+ text:["When Ahmed moved to a new neighborhood, he missed his old friends. One afternoon, he found a small library at the end of his street.","Inside, an old librarian showed him a map hidden in a book. The map led to a garden behind the library, where children read and planted flowers.","Ahmed visited every week. Soon, the little library became the place where he made new friends and discovered his love of reading."],
+ vocab:[["neighborhood","حي سكني"],["hidden","مخفي"],["discover","يكتشف"],["librarian","أمين مكتبة"]],
+ quiz:[["Why was Ahmed sad at first?",["He lost a book","He missed his old friends","He was ill","He had no school"],1,"افتقد صحابه القدام."],
+ ["What was hidden in a book?",["A key","A photo","A map","Money"],2,"خريطة."],
+ ["Where did the map lead?",["To a garden","To a market","To the sea","To his house"],0,"لحديقة ورا المكتبة."],
+ ["How did Ahmed change?",["He stopped reading","He made friends and loved reading","He moved again","He became a librarian"],1,"عمل صحاب وحب القراءة."]]},
+B2:{title:"A Decision at Dawn",ar:"قرار عند الفجر",
+ text:["Mona had trained for months, yet on the morning of the science competition she considered withdrawing. Her project had failed twice during rehearsals, and she feared embarrassing herself.","Instead of hiding her mistakes, she explained what had gone wrong and how each failure had improved the design. The judges were impressed not only by the final model, but also by her honesty.","Mona did not win first prize, but she left with something more valuable: confidence that setbacks could become evidence of learning."],
+ vocab:[["withdraw","ينسحب"],["rehearsal","تدريب / بروفة"],["setback","انتكاسة / عثرة"],["evidence","دليل"]],
+ quiz:[["Why did Mona consider withdrawing?",["She was late","Her project had failed in rehearsals","She forgot her project","The judges were absent"],1,"المشروع فشل في التدريبات."],
+ ["What did she explain to the judges?",["Only the final result","Her mistakes and improvements","Her family history","The prize she wanted"],1,"أخطاءها والتحسينات."],
+ ["What impressed the judges?",["Her honesty and model","Her clothes","Her speed","Her silence"],0,"صدقها والنموذج."],
+ ["What did Mona gain?",["First prize","Money","Confidence","A new project"],2,"الثقة."]]},
+C1:{title:"The Cartographer of Silence",ar:"رسام خرائط الصمت",
+ text:["For decades, Elias had mapped coastlines with meticulous precision, believing that every place could be reduced to coordinates. Retirement, however, confronted him with a landscape no instrument could measure: the silence of his empty house.","He began recording the sounds of his neighborhood—the baker's shutters, children arguing over football, rain negotiating with the roof—and discovered that attention, unlike measurement, transformed what it touched.","By winter, his notebook had become an atlas of belonging. Elias understood that a map's purpose was not merely to show where things were, but to reveal why they mattered."],
+ vocab:[["meticulous","دقيق جدًا"],["coordinates","إحداثيات"],["transform","يحوّل"],["belonging","انتماء"]],
+ quiz:[["What did Elias believe at first?",["Places could be reduced to coordinates","Silence was music","Maps were useless","Retirement was easy"],0,"كان مؤمن بالإحداثيات فقط."],
+ ["What could his instruments not measure?",["The coastline","The silence of his house","The rain","The neighborhood"],1,"صمت بيته الفاضي."],
+ ["What did he begin recording?",["Weather reports","Neighborhood sounds","Old maps","Conversations only"],1,"أصوات الحي."],
+ ["What did he finally understand?",["Maps should be larger","Maps reveal why places matter","Silence should be avoided","Measurement is everything"],1,"الخريطة توضح أهمية المكان."]]}
+};
+var storyLevel="A1";
+function renderStoryChips(){
+ $("#storyChips").innerHTML=Object.keys(STORIES).map(function(l){
+  return '<button type="button" class="chip'+(l===storyLevel?" on":"")+'" data-story-level="'+l+'">'+l+'</button>';
+ }).join("");
+ $$("[data-story-level]").forEach(function(b){b.addEventListener("click",function(){
+  storyLevel=b.getAttribute("data-story-level");renderStoryChips();renderStory();
+ })});
+}
+function renderStory(){
+ var st=STORIES[storyLevel],full=st.text.join(" ");
+ $("#storyCard").innerHTML='<span class="tag violet en">'+storyLevel+'</span>'+
+ '<h3 class="en" style="font-size:30px;text-align:left;margin-top:10px">'+esc(st.title)+'</h3><p><b>'+esc(st.ar)+'</b></p>'+
+ '<div class="story-text">'+st.text.map(function(p){return "<p>"+esc(p)+"</p>"}).join("")+'</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal" data-say="'+esc(full)+'">🔊 اسمع القصة</button>'+
+ '<button type="button" class="btn btn-ghost" data-say="'+esc(full)+'" data-slow>🐢 اسمع بطيء</button></div>'+
+ '<h3 style="margin-top:20px">كلمات مهمة</h3><div class="grid g4">'+
+ st.vocab.map(function(v){return '<div class="idea-panel" style="text-align:center"><b class="en" style="font-size:21px">'+esc(v[0])+'</b><br>'+esc(v[1])+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal btn-sm" data-say="'+esc(v[0])+'">🔊</button></div></div>'}).join("")+'</div>'+
+ '<div class="idea-grid" style="margin-top:18px">'+
+ recorderBox("story-"+storyLevel,"اقرأ قصة "+st.title+" بصوت عالٍ وسجّل قراءتك.")+
+ '<div class="idea-panel"><h3>❓ أسئلة فهم القصة</h3><div id="storyQuiz"></div>'+
+ '<div class="idea-status" id="storyScore">النتيجة: 0 / '+st.quiz.length+'</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-ghost btn-sm" id="retryStory">↻ عيد الأسئلة</button></div></div></div>';
+ mountRecorders($("#storyCard"));
+ var answered=0,right=0;
+ function drawQuiz(){
+  answered=0;right=0;$("#storyScore").textContent="النتيجة: 0 / "+st.quiz.length;
+  $("#storyQuiz").innerHTML=st.quiz.map(function(q,qi){
+   return '<div class="quiz-q" data-sq="'+qi+'"><b class="en" style="display:block;text-align:left">'+(qi+1)+'. '+esc(q[0])+'</b>'+
+   q[1].map(function(o,oi){return '<button type="button" class="opt en" data-sopt="'+oi+'">'+esc(o)+'</button>'}).join("")+
+   '<div class="quiz-feedback"></div></div>';
+  }).join("");
+  $$("[data-sq]",$("#storyQuiz")).forEach(function(wrap,qi){
+   var q=st.quiz[qi];
+   $$("[data-sopt]",wrap).forEach(function(btn,oi){btn.addEventListener("click",function(){
+    if(wrap.getAttribute("data-answered"))return;wrap.setAttribute("data-answered","1");
+    var ok=oi===q[2];answered++;if(ok)right++;
+    $$("[data-sopt]",wrap).forEach(function(b,idx){b.disabled=true;if(idx===q[2])b.classList.add("right");else if(idx===oi)b.classList.add("wrong")});
+    var fb=$(".quiz-feedback",wrap);fb.className="quiz-feedback show "+(ok?"good":"bad");
+    fb.innerHTML=(ok?"✅ صح! ":"❌ غلط. الإجابة الصح: <b class='en'>"+esc(q[1][q[2]])+"</b> ")+esc(q[3]);
+    $("#storyScore").innerHTML=answered<st.quiz.length?"النتيجة حتى الآن: "+right+" / "+answered:
+     "🏆 درجتك في القصة: "+right+" من "+st.quiz.length+" ("+Math.round(right/st.quiz.length*100)+"%)";
+    if(answered===st.quiz.length)awardOnce("story-quiz-"+storyLevel,Math.max(5,right*3),"خلصت أسئلة قصة "+storyLevel);
+   })});
+  });
+ }
+ drawQuiz();$("#retryStory").addEventListener("click",drawQuiz);
+}
+renderStoryChips();renderStory();
+
+/* ---------- games ---------- */
+var MATCH_WORDS=[["brave","شجاع"],["journey","رحلة"],["improve","يُحسّن"],["confident","واثق"],["habit","عادة"],["challenge","تحدي"],["future","مستقبل"],["healthy","صحي"]];
+var ORDER_SENTENCES=[
+"I practice English every day","She goes to school by bus","We visited the library yesterday","Can you help me please",
+"My favorite subject is English","They are playing football now","I have lived here since 2020","Learning a language takes time"];
+var LISTEN_GAME=[
+["Can I have a cup of tea, please?",["طلب شاي","طلب قهوة","سؤال عن مكان","وداع"],0],
+["Go straight and turn left.",["حوّل يمين","امشِ على طول وحوّل شمال","ارجع ورا","اقف هنا"],1],
+["I am looking for a blue shirt.",["بدور على قميص أزرق","اشتريت حذاء","عايز أكل","أنا تعبان"],0],
+["My train leaves at nine o'clock.",["القطار يوصل تسعة","القطار يمشي الساعة تسعة","المحطة بعيدة","التذكرة غالية"],1],
+["She has lived here since 2019.",["هي عايشة هنا من 2019","هي سافرت 2019","هي هتعيش هنا بكرة","هي زارت المكان مرة"],0],
+["Break a leg in your exam!",["اكسر رجلك","حظ سعيد في الامتحان","نام بدري","ذاكر بسرعة"],1]];
+var gameType="match";
+function renderGame(){
+ $$("#gameChips .chip").forEach(function(c){c.classList.toggle("on",c.getAttribute("data-game")===gameType)});
+ if(gameType==="match")renderMatch();else if(gameType==="order")renderOrder();else renderListen();
+}
+$$("#gameChips .chip").forEach(function(c){c.addEventListener("click",function(){gameType=c.getAttribute("data-game");renderGame()})});
+function renderMatch(){
+ var words=shuffle(MATCH_WORDS),meanings=shuffle(MATCH_WORDS),selected=null,matched=0,tries=0;
+ $("#gameCard").innerHTML='<h3>🧩 طابق الكلمة بمعناها</h3><p class="mut">اضغط كلمة إنجليزية، وبعدين اضغط معناها الصح بالعربي.</p>'+
+ '<div class="game-board"><div>'+words.map(function(w){return '<button type="button" class="game-tile en" data-match-word="'+esc(w[0])+'">'+esc(w[0])+'</button>'}).join("")+'</div>'+
+ '<div>'+meanings.map(function(w){return '<button type="button" class="game-tile" data-match-meaning="'+esc(w[0])+'">'+esc(w[1])+'</button>'}).join("")+'</div></div>'+
+ '<div class="idea-status" id="matchStatus">طابقت 0 من '+MATCH_WORDS.length+'</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-ghost" id="newMatch">🔀 جولة جديدة</button></div>';
+ $("#newMatch").addEventListener("click",renderMatch);
+ $$("[data-match-word]").forEach(function(b){b.addEventListener("click",function(){
+  if(b.disabled)return;$$("[data-match-word]").forEach(function(x){x.classList.remove("sel")});
+  selected=b;b.classList.add("sel");speak(b.getAttribute("data-match-word"),false);
+ })});
+ $$("[data-match-meaning]").forEach(function(b){b.addEventListener("click",function(){
+  if(b.disabled)return;
+  if(!selected){toast("اختار كلمة إنجليزية الأول");return}
+  tries++;
+  if(selected.getAttribute("data-match-word")===b.getAttribute("data-match-meaning")){
+   selected.classList.add("right");b.classList.add("right");selected.disabled=true;b.disabled=true;selected=null;matched++;
+   $("#matchStatus").textContent=matched===MATCH_WORDS.length?"🏆 كسبت! طابقت كل الكلمات في "+tries+" محاولة.":"✅ صح! طابقت "+matched+" من "+MATCH_WORDS.length;
+   if(matched===MATCH_WORDS.length)awardOnce("game-match-"+todayKey(),15,"كسبت لعبة المطابقة");
+  }else{
+   b.classList.add("wrong");setTimeout(function(){b.classList.remove("wrong")},700);
+   $("#matchStatus").textContent="❌ مش دي — جرّب معنى تاني. طابقت "+matched+" من "+MATCH_WORDS.length;
+  }
+ })});
+}
+var orderIndex=0;
+function renderOrder(){
+ var sentence=ORDER_SENTENCES[orderIndex%ORDER_SENTENCES.length],words=sentence.split(" "),bank=shuffle(words);
+ if(bank.join(" ")===sentence&&words.length>2){var t=bank[0];bank[0]=bank[1];bank[1]=t}
+ var chosen=[];
+ $("#gameCard").innerHTML='<h3>🔤 رتّب الجملة</h3><p class="mut">اضغط الكلمات بالترتيب الصح عشان تبني جملة إنجليزية سليمة. جملة '+(orderIndex%ORDER_SENTENCES.length+1)+' من '+ORDER_SENTENCES.length+'</p>'+
+ '<div class="sentence-line" id="sentenceLine"><span class="mut">جملتك هتظهر هنا…</span></div>'+
+ '<div class="word-bank" style="margin-top:16px">'+bank.map(function(w,i){return '<button type="button" class="word-chip en" data-order-word="'+i+'">'+esc(w)+'</button>'}).join("")+'</div>'+
+ '<div class="idea-status" id="orderStatus">اختار أول كلمة.</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-ghost" id="undoOrder">↩ شيل آخر كلمة</button>'+
+ '<button type="button" class="btn btn-teal" id="checkOrder">افحص الجملة</button>'+
+ '<button type="button" class="btn btn-navy" id="nextOrder">جملة جديدة</button></div>';
+ function draw(){
+  $("#sentenceLine").innerHTML=chosen.length?chosen.map(function(w){return '<span class="word-chip en">'+esc(w)+'</span>'}).join(""):'<span class="mut">جملتك هتظهر هنا…</span>';
+ }
+ $$("[data-order-word]").forEach(function(b){b.addEventListener("click",function(){
+  if(b.disabled)return;b.disabled=true;b.classList.add("used");chosen.push(b.textContent);draw();
+ })});
+ $("#undoOrder").addEventListener("click",function(){
+  if(!chosen.length)return;var last=chosen.pop();
+  var btn=$$("[data-order-word]").filter(function(b){return b.disabled&&b.textContent===last}).pop();
+  if(btn){btn.disabled=false;btn.classList.remove("used")}draw();
+ });
+ $("#checkOrder").addEventListener("click",function(){
+  var built=chosen.join(" ");
+  if(built===sentence){
+   $("#orderStatus").innerHTML="🏆 صح! الجملة هي: <b class='en'>"+esc(sentence)+".</b>";
+   speak(sentence,false);awardOnce("game-order-"+(orderIndex%ORDER_SENTENCES.length),8,"رتبت جملة صح");
+  }else $("#orderStatus").textContent=chosen.length<words.length?"لسه ناقص كلمات — كمّل الجملة الأول.":"❌ الترتيب مش صح — شيل كلمات وجرّب تاني.";
+ });
+ $("#nextOrder").addEventListener("click",function(){orderIndex++;renderOrder()});
+}
+var listenIndex=0,listenScore=0,listenAnswered=0;
+function renderListen(){
+ var item=LISTEN_GAME[listenIndex%LISTEN_GAME.length];
+ $("#gameCard").innerHTML='<h3>🎧 اسمع واختر</h3><p class="mut">اسمع الجملة الإنجليزية واختار معناها الصح. سؤال '+(listenIndex%LISTEN_GAME.length+1)+' من '+LISTEN_GAME.length+' · نتيجتك: '+listenScore+' / '+listenAnswered+'</p>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-teal" data-say="'+esc(item[0])+'">🔊 اسمع الجملة</button>'+
+ '<button type="button" class="btn btn-ghost" data-say="'+esc(item[0])+'" data-slow>🐢 اسمع بطيء</button></div>'+
+ '<div style="margin-top:16px">'+item[1].map(function(o,i){return '<button type="button" class="opt" data-listen-opt="'+i+'">'+esc(o)+'</button>'}).join("")+'</div>'+
+ '<div class="idea-status" id="listenStatus">اسمع الأول وبعدين اختار.</div>'+
+ '<div class="idea-actions"><button type="button" class="btn btn-navy" id="nextListen" disabled>السؤال اللي بعده</button></div>';
+ $$("[data-listen-opt]").forEach(function(b,oi){b.addEventListener("click",function(){
+  if(b.disabled)return;var ok=oi===item[2];listenAnswered++;if(ok)listenScore++;
+  $$("[data-listen-opt]").forEach(function(x,idx){x.disabled=true;if(idx===item[2])x.classList.add("right");else if(idx===oi)x.classList.add("wrong")});
+  $("#listenStatus").innerHTML=(ok?"✅ صح! ":"❌ غلط. ")+"الجملة كانت: <b class='en'>"+esc(item[0])+"</b> — نتيجتك "+listenScore+" / "+listenAnswered;
+  $("#nextListen").disabled=false;
+  if(ok)awardOnce("game-listen-"+(listenIndex%LISTEN_GAME.length),5,"جاوبت لعبة الاستماع صح");
+ })});
+ $("#nextListen").addEventListener("click",function(){listenIndex++;renderListen()});
+}
+renderGame();
+
+/* ---------- certificate ---------- */
+function certData(){
+ return {name:state.name||$("#pName").value.trim(),cls:state.cls||$("#pClass").value.trim(),
+ level:state.level||"",score:state.testScore||"",points:state.points,date:new Date().toLocaleDateString("ar-EG")};
+}
+var _certSig="";
+function renderCertificate(){
+ var c=certData(),sig=JSON.stringify(c);
+ if(sig===_certSig&&$("#certCard").innerHTML)return;_certSig=sig;
+ $("#certCard").innerHTML='<div class="idea-grid"><div>'+
+ '<h3>بيانات الشهادة</h3>'+
+ '<p class="mut">الشهادة بتاخد اسمك ومستواك من حسابك واختبار تحديد المستوى. لو لسه ما عملتش الاختبار، اعمله الأول عشان الشهادة تبقى بدرجتك الحقيقية.</p>'+
+ '<div class="example"><b>الاسم:</b> '+(c.name?esc(c.name):"لسه ما كتبتش اسمك")+'<br><b>الفصل:</b> '+(c.cls?esc(c.cls):"—")+
+ '<br><b>المستوى:</b> '+(c.level?'<span class="en">'+c.level+'</span> ('+esc(c.score)+')':"لسه ما عملتش اختبار المستوى")+
+ '<br><b>النقاط:</b> '+c.points+'</div>'+
+ '<div class="idea-actions"><a class="btn btn-ghost" href="#profile">اكتب اسمي</a><a class="btn btn-ghost" href="#test">اعمل اختبار المستوى</a>'+
+ '<button type="button" class="btn btn-gold" id="printCert">🖨 اطبع الشهادة / احفظ PDF</button></div>'+
+ '<div class="idea-status" id="certStatus">'+(c.name&&c.level?"شهادتك جاهزة للطباعة يا بطل 🏆":"اكتب اسمك واعمل اختبار المستوى، وبعدين اطبع شهادتك.")+'</div></div>'+
+ '<div class="cert-preview" aria-label="معاينة الشهادة"><div style="font-size:34px">🏆</div>'+
+ '<div class="en" style="font-weight:900;color:#0d2b4c">Mr. Mahmoud Tarek English Library</div>'+
+ '<h3 style="font-size:30px;margin:8px 0">شهادة مستوى لغة إنجليزية</h3><p>تشهد المكتبة بأن الطالب</p>'+
+ '<div class="cert-name">'+(c.name?esc(c.name):"اسم الطالب")+'</div>'+
+ '<p>قد أتم اختبار تحديد المستوى وحقق مستوى</p><div class="cert-level en">'+(c.level||"—")+'</div>'+
+ '<p>'+(c.score?"الدرجة: <b>"+esc(c.score)+"</b> · ":"")+(c.cls?"الفصل: <b>"+esc(c.cls)+"</b> · ":"")+"التاريخ: "+esc(c.date)+'</p>'+
+ '<p style="margin-top:24px">Mr. Mahmoud Tarek<br><span class="mut">English Teacher</span></p></div></div>';
+ $("#printCert").addEventListener("click",function(){
+  var d=certData();
+  if(!d.name){toast("اكتب اسمك في حسابي الأول");document.getElementById("profile").scrollIntoView({behavior:"smooth"});return}
+  if(!d.level){toast("اعمل اختبار تحديد المستوى الأول");document.getElementById("test").scrollIntoView({behavior:"smooth"});return}
+  var w=window.open("","_blank");
+  if(!w){toast("المتصفح منع نافذة الطباعة — اسمح بالنوافذ المنبثقة وجرّب تاني");return}
+  w.document.write('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>شهادة '+esc(d.name)+'</title>'+
+  '<style>body{font-family:Arial,sans-serif;background:#f4f7fb;margin:0;padding:32px;color:#10263f}.cert{max-width:900px;margin:auto;background:#fffdf4;border:8px double #e9a820;border-radius:24px;padding:56px 40px;text-align:center}h1{color:#0d2b4c}.name{font-size:44px;font-weight:900;color:#0e7c86;border-bottom:3px solid #e9a820;display:inline-block;padding:0 32px}.level{font-size:84px;font-weight:900;color:#0d2b4c;line-height:1.1}.en{direction:ltr}@media print{body{background:#fff;padding:0}.cert{box-shadow:none}}</style></head><body>'+
+  '<div class="cert"><div style="font-size:54px">🏆</div><div class="en" style="font-weight:900;color:#0d2b4c">Mr. Mahmoud Tarek English Library</div>'+
+  '<h1>شهادة مستوى لغة إنجليزية</h1><p>تشهد المكتبة بأن الطالب</p><div class="name">'+esc(d.name)+'</div>'+
+  '<p>قد أتم اختبار تحديد المستوى وحقق مستوى</p><div class="level en">'+esc(d.level)+'</div>'+
+  '<p>الدرجة: <b>'+esc(d.score)+'</b>'+(d.cls?' &nbsp;·&nbsp; الفصل: <b>'+esc(d.cls)+'</b>':'')+' &nbsp;·&nbsp; النقاط: <b>'+d.points+'</b></p>'+
+  '<p>التاريخ: '+esc(d.date)+'</p><p style="margin-top:44px"><b>Mr. Mahmoud Tarek</b><br>English Teacher<br><span class="en">0575112439 · 01001457554</span></p></div>'+
+  '<script>window.onload=function(){setTimeout(function(){window.print()},350)}<\/script></body></html>');
+  w.document.close();
+  awardOnce("certificate-"+d.level+"-"+todayKey(),10,"عملت شهادة المستوى");
+ });
+}
+renderCertificate();
+setInterval(renderCertificate,20000);
+
+/* resources entries */
+if(typeof RES!=="undefined"){
+ RES.push(
+ ["كلمة اليوم الموسعة","vocabulary","A1 A2 B1","كلمة يومية بمعنى ومثال وجملة من عندك وتسجيل صوتي.","#word"],
+ ["تحدي 30 يوم وسلسلة الأيام","speaking","A1 A2 B1 B2","مهمة صوت ونشاط سريع كل يوم لمدة 30 يوم.","#challenge"],
+ ["لوحة شرف أبطال الأسبوع","honor","A1 A2 B1 B2 C1","أعلى الطلاب نقاطًا على الجهاز خلال الأسبوع.","#honor"],
+ ["محادثة صوتية سؤال وجواب","speaking","A1 A2 B1 B2","اسمع السؤال وسجل إجابتك وقارن بإجابة نموذجية.","#conversation"],
+ ["قصص قصيرة لكل مستوى","reading","A1 A2 B1 B2 C1","قصة بمستواك مع استماع وأسئلة وتسجيل قراءة.","#stories"],
+ ["ألعاب: مطابقة وترتيب واستماع","games","A1 A2 B1","ثلاث ألعاب سريعة بتصحيح فوري ونقاط.","#games"],
+ ["شهادة مستوى باسم الطالب","certificate","A1 A2 B1 B2 C1","شهادة قابلة للطباعة بالاسم والمستوى والدرجة.","#certificate"]);
+ if(typeof renderRes==="function")renderRes();
+}
+})();
+</script>
+<!-- MT-IDEAS-END -->
 
 </body>
 </html>
