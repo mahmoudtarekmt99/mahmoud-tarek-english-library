@@ -1,4 +1,4 @@
-const CACHE = "from-zero-to-hero-v9";
+const CACHE = "from-zero-to-hero-v10";
 const ASSETS = [
   "./",
   "./index.html",
